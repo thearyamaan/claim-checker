@@ -1,0 +1,6 @@
+pandas
+sentence-transformers
+matplotlib
+pytest
+jupyter
+streamlit

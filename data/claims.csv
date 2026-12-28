@@ -1,0 +1,41 @@
+id,paper,claim,supported,kind,note
+1,A,"After 30 months of calendar ageing, the BYD cells were down by about 8% in capacity.",yes,supported,Says “calendar capacity loss of nearly 5% and 8% after 30 months respectively”
+2,A,"Of the three makes tested, Samsung's cells coped best with repeated cycling.",yes,supported,Says “a better cycle life compared to the other two battery cells”
+3,A,The Samsung cell was down to 80% state of health after 5000 cycles.,no,wrong number,3000 changed to 5000; says “80% state of health after 3000 cycles”
+4,A,Samsung cells have a longer cycle life than those of any other manufacturer.,no,exaggeration,Two others stretched to all; says “compared to the other two battery cells”
+5,B,Emptying the cells before storing them avoided the severe loss of silicon capacity.,yes,supported,Says “but not when cells were fully discharged prior to storage”
+6,B,The cells spent four years in storage at 21 °C.,yes,supported,Says “after storage at 21 °C for four years”
+7,B,Impedance grew less in cells kept at a high state of charge.,no,wrong direction,Higher changed to less; says “Impedance rise was also significantly higher when cells were kept at high SOCs”
+8,B,Storing the cells at a lower temperature slowed the loss of silicon capacity.,no,not mentioned,Only one storage temperature is given: “21 °C”
+9,C,"At 25 °C and full charge, the model put the capacity loss after 10 months at 6.4%.",yes,supported,Says “the capacity drops 6.4% of its original capacity after 10 months”
+10,C,Keeping cells cooler in storage would help them last longer.,yes,supported,Says “a lower cell working temperature and a larger particle size could prolong the battery life”
+11,C,Shrinking the anode particles to 6.55 μm pushed the 10-month capacity loss above 32%.,no,wrong number,22% changed to 32%; says “the capacity drop ratio is over 22% after 10 months”
+12,C,Smaller anode particles extend the life of a stored battery.,no,wrong direction,Larger changed to smaller; says “a larger particle size could prolong the battery life”
+13,D,Squeezing the cells made the capacity loss from 4C charging worse.,yes,supported,Says “applying compressive loads exacerbated the capacity loss”
+14,D,The pouch cells were pressed at up to 440 kPa.,yes,supported,Says “nominal pressures of 0-440 kPa”
+15,D,Stripping the plated lithium took less time in cells under compression.,no,wrong direction,Longer changed to shorter; says “the duration of lithium stripping was higher for cells under mechanical compressive loading”
+16,D,Mechanical compression ruins any battery that is charged quickly.,no,exaggeration,More plating stretched to ruin; says “applied mechanical compression causes increased lithium plating”
+17,E,"With the physics-based approach, the batteries aged 30% less than with existing methods.",yes,supported,Says “decreasing degradation by 30% compared to existing methods”
+18,E,Conventional methods do not let a battery complete more cycles before it wears out.,yes,supported,Says “conventional approaches cannot increase the number of cycles a battery can manage over its lifetime”
+19,E,The physics-based approach brought in 40% more revenue than existing methods.,no,wrong number,20% changed to 40%; says “this approach can increase revenue by 20%”
+20,E,The physics-based approach also cut the cost of cooling the batteries.,no,not mentioned,Cooling never appears
+21,F,A water content of 950 ppm did no visible harm to capacity retention.,yes,supported,Says “the addition of 950 ppm water has no evident impact on capacity retention”
+22,F,"The more water was added, the thicker the SEI layer on the graphite became.",yes,supported,Says “A significant thickening of the SEI on Gr is observed as the water concentration is increased”
+23,F,Cells with LiFSI keep their capacity however much water gets in.,no,exaggeration,"True at 950 ppm, stretched to any amount; says “2300 ppm water or 6000 ppm water shows a distinct capacity fade”"
+24,F,Adding water also made the cells swell.,no,not mentioned,Swelling never appears
+25,G,"At 2C, the LCO/graphite cells were left with just 11.1% of their starting capacity.",yes,supported,Says “LCO/graphite retained only 11.1% at 2C”
+26,G,"In both cell types, the graphite anode gathered the most lithium at 2C.",yes,supported,Says “maximum lithium accumulation in graphite anodes at 2C for both chemistries”
+27,G,The NMC811 cells kept 83.5% of their initial capacity at 3C.,no,wrong number,63.5% changed to 83.5%; says “63.5% at 3C”
+28,G,The NMC811 cells held on to more capacity at 2C than at 1C.,no,wrong direction,"Less changed to more; says “99.7% of its initial discharge capacity at 0.3C and 1C, decreasing to 72.3% at 2C”"
+29,H,Raising the porosity by 5% can add more than 30% to a battery's service life.,yes,supported,Says “porosity by 5% can extend service life by over 30%”
+30,H,Extra lithium can make a cell fail sooner if its other reserves are too small.,yes,supported,Says “can accelerate failure if not supported by sufficient structural or ionic buffers”
+31,H,A little more electrolyte stops a battery from ageing altogether.,no,exaggeration,Longer life stretched to no ageing; says “increasing electrolyte volume by just 1%”
+32,H,Increasing the electrolyte volume made the cells more expensive to produce.,no,not mentioned,Cost never appears
+33,I,"The simulated grid battery was made up of 18,900 separate cells.",yes,supported,Says “consisting of 18900 individual cells”
+34,I,"Over the system's life, differences in how fast single cells wear out matter most.",yes,supported,Says “the variation in degradation rate of individual cells dominates the system behaviour over the lifetime”
+35,I,On-off thermal control gave better overall efficiency than proportional control.,no,wrong direction,The two swapped; says “proportional control improving overall efficiency by 5 %-pts over on-off methods”
+36,I,Replacing the weakest cells early kept the whole system running for longer.,no,not mentioned,Replacing cells never appears
+37,J,Fitting an ageing model with 3 parameters takes data from 13 cells or more.,yes,supported,"Says “1, 2 or 3 parameters respectively required data from at least 9, 11 or 13 cells”"
+38,J,"The older a group of cells gets, the more its members differ from one another.",yes,supported,"Says “Intrinsic variability between cells, caused by manufacturing differences, occurs throughout life and increases with age”"
+39,J,An ageing model with 2 parameters needs at least 15 cells for a consistent fit.,no,wrong number,"11 changed to 15; says “1, 2 or 3 parameters respectively required data from at least 9, 11 or 13 cells”"
+40,J,Testing 13 cells is always enough to capture manufacturing variability.,no,exaggeration,A minimum stretched to always enough; says “at least these numbers of cells”

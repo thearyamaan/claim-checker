@@ -1,0 +1,9 @@
+id,paper,claim,supported,kind,note
+41,K,The data came from 225 cells aged in many different ways.,yes,supported,Says “225 nickel-manganese-cobalt/graphite Li-ion cells aged under a wide range of conditions”
+42,K,Some signs of wear seen early on are closely linked to how long a cell will last.,yes,supported,Says “some of which correlate strongly with cell lifetime”
+43,K,"For in-distribution cells, the average error of the lifetime prediction was 10.1%.",no,wrong number,15.1% changed to 10.1%; says “15.1% mean absolute percentage error”
+44,K,Lifetime predictions were more accurate for out-of-distribution cells than for in-distribution ones.,no,wrong direction,The two swapped; says “21.8% mean absolute percentage error for out-of-distribution cells”
+45,L,"Trained on only 18 cells, the model had an average capacity error of 0.53%.",yes,supported,Says “A model trained with only 18 tested cells achieves an overall mean-absolute-error of 0.53%”
+46,L,The ageing tests went on for over three years.,yes,supported,Says “32 cells tested during more than three years”
+47,L,The model makes laboratory testing of batteries completely unnecessary.,no,exaggeration,Less testing stretched to none; says “mitigate the need for exhaustive laboratory testing”
+48,L,The model also predicted when the cells would overheat.,no,not mentioned,Overheating never appears
