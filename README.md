@@ -4,7 +4,7 @@ Which kinds of unsupported scientific claim can a computer catch by itself, and 
 
 This is a small pilot on battery ageing. Checking claims automatically is an established research topic; [SciFact](https://arxiv.org/abs/2004.14974) is the closest work.
 
-**Status:** the claims and the [guess](GUESS.md) are written. The test has not been run, so there are no results yet.
+**Status:** the claims, the [guess](GUESS.md) and the three checks are ready. The test on the 40 claims has not been run, so there are no results yet.
 
 ## The idea
 
@@ -29,3 +29,21 @@ Take this invented abstract:
 - Supported claims are reworded, not copied. Each unsupported claim changes one thing, and its note says what.
 - The abstracts are arXiv metadata, which is [CC0](https://info.arxiv.org/help/api/tou.html). Only broken symbols were cleaned up.
 - A second person has not labelled the claims yet.
+
+## The checks
+
+- **Numbers** flags a claim with a number that the abstract doesn't have.
+- **Words** flags a claim if less than 77.5% of its main words are in the abstract.
+- **Language model** flags a claim if no sentence in the abstract leads to it, according to [nli-deberta-v3-small](https://huggingface.co/cross-encoder/nli-deberta-v3-small).
+
+On the 8 practice claims they got 5, 5 and 8 right. Flagging nothing gets 4. The words cutoff was chosen on these same claims, so its 5 is flattering.
+
+## How to run it
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest
+```
+
+The first run downloads the language model (568 MB). `python friend_sheet.py` makes the page a second person uses to label the test claims.
