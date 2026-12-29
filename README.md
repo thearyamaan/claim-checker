@@ -2,6 +2,8 @@
 
 Which kinds of unsupported scientific claim can a computer catch by itself, and which still need a person? On 40 claims about battery ageing, a small language model caught 19 of the 20 unsupported ones, but it also flagged 6 of the 20 supported ones, so a person still has to check what it flags.
 
+**Try it:** [battery-claim-checker.streamlit.app](https://battery-claim-checker.streamlit.app) (it may take a minute to wake up)
+
 ![Grid of unsupported claims caught by each check, with false alarms underneath](figures/caught.png)
 
 The numbers check catches only wrong numbers. The words check catches a lot because it flags nearly everything. The language model is the only one that catches all four kinds without doing that.
@@ -73,7 +75,7 @@ pytest
 jupyter notebook experiment.ipynb
 ```
 
-To try the checks on your own text, run `streamlit run app.py`:
+To run the [website](https://battery-claim-checker.streamlit.app) on your own computer, use `streamlit run app.py`:
 
 ![The page, showing the three checks' answers and the closest sentence highlighted](figures/page.png)
 
