@@ -1,0 +1,121 @@
+id,paper,supported,kind,check,flagged,detail,sentence
+1,A,yes,supported,numbers,False,,
+1,A,yes,supported,words,True,0.625,
+1,A,yes,supported,model,False,0.996,It is found that the Sony and BYD cells with LFP chemistry has calendar capacity loss of nearly 5% and 8% after 30 months respectively.
+2,A,yes,supported,numbers,False,,
+2,A,yes,supported,words,True,0.375,
+2,A,yes,supported,model,False,0.982,"Moreover, the Samsung NMC cell reached 80% state of health after 3000 cycles at 35C and 75% discharge depth suggesting a better cycle life compared to the other two battery cells with the same conditions"
+3,A,no,wrong number,numbers,True,5000,
+3,A,no,wrong number,words,False,0.833,
+3,A,no,wrong number,model,True,0.036,"Moreover, the Samsung NMC cell reached 80% state of health after 3000 cycles at 35C and 75% discharge depth suggesting a better cycle life compared to the other two battery cells with the same conditions"
+4,A,no,exaggeration,numbers,False,,
+4,A,no,exaggeration,words,True,0.625,
+4,A,no,exaggeration,model,True,0.011,"Moreover, the Samsung NMC cell reached 80% state of health after 3000 cycles at 35C and 75% discharge depth suggesting a better cycle life compared to the other two battery cells with the same conditions"
+5,B,yes,supported,numbers,False,,
+5,B,yes,supported,words,True,0.5,
+5,B,yes,supported,model,True,0.006,"We show that severe losses of Si capacity occurred due to particle isolation when cells were stored at high states of charge (SOC), but not when cells were fully discharged prior to storage."
+6,B,yes,supported,numbers,False,,
+6,B,yes,supported,words,False,0.8,
+6,B,yes,supported,model,False,0.996,"Here, we analyze aging effects on 450 mAh pouch cells containing 15 wt% of Si (and 73 wt% graphite) after storage at 21 °C for four years."
+7,B,no,wrong direction,numbers,False,,
+7,B,no,wrong direction,words,True,0.625,
+7,B,no,wrong direction,model,True,0.247,"Despite their remarkable storage capability, silicon continuously reacts with the electrolyte, accelerating time-dependent cell performance fade."
+8,B,no,not mentioned,numbers,False,,
+8,B,no,not mentioned,words,True,0.375,
+8,B,no,not mentioned,model,True,0.003,"Here, we analyze aging effects on 450 mAh pouch cells containing 15 wt% of Si (and 73 wt% graphite) after storage at 21 °C for four years."
+9,C,yes,supported,numbers,False,,
+9,C,yes,supported,words,True,0.571,
+9,C,yes,supported,model,False,0.992,"It was found that at 25 °C working temperature and 100% SOC, the capacity drops 6.4% of its original capacity after 10 months."
+10,C,yes,supported,numbers,False,,
+10,C,yes,supported,words,True,0.286,
+10,C,yes,supported,model,False,0.995,"Our simulation results demonstrate that a smaller SOC, a lower cell working temperature and a larger particle size could prolong the battery life during the storage period."
+11,C,no,wrong number,numbers,True,32,
+11,C,no,wrong number,words,True,0.375,
+11,C,no,wrong number,model,False,0.946,"Also, when the anode particle size decreases from 26.2 μm to 6.55 μm, the capacity drop ratio is over 22% after 10 months under the same operation condition."
+12,C,no,wrong direction,numbers,False,,
+12,C,no,wrong direction,words,True,0.571,
+12,C,no,wrong direction,model,True,0.012,"In this work, an electrochemical model for NMC-graphite Li-ion battery was developed to investigate its calendar loss behavior."
+13,D,yes,supported,numbers,False,,
+13,D,yes,supported,words,True,0.667,
+13,D,yes,supported,model,False,0.99,"Experimental results show that cells charged at 4C-rate experienced significant capacity fade, and applying compressive loads exacerbated the capacity loss."
+14,D,yes,supported,numbers,False,,
+14,D,yes,supported,words,True,0.6,
+14,D,yes,supported,model,False,0.976,Pouch cells of capacity 20mAh were compressively loaded to nominal pressures of 0-440 kPa and subjected to 10 cycles of fast charging at 1C and 4C.
+15,D,no,wrong direction,numbers,False,,
+15,D,no,wrong direction,words,True,0.625,
+15,D,no,wrong direction,model,True,0.008,We report the lithium plating associated capacity loss during fast charging of compressively loaded lithium-ion batteries (LIBs).
+16,D,no,exaggeration,numbers,False,,
+16,D,no,exaggeration,words,True,0.429,
+16,D,no,exaggeration,model,True,0.01,We report the lithium plating associated capacity loss during fast charging of compressively loaded lithium-ion batteries (LIBs).
+17,E,yes,supported,numbers,False,,
+17,E,yes,supported,words,True,0.75,
+17,E,yes,supported,model,True,0.003,"Analysis of the data shows that conventional approaches cannot increase the number of cycles a battery can manage over its lifetime, but the physics-based approach increases the lifetime both in terms of years and number of cycles, as well as the revenue per year, increasing the possible lifetime revenue by 70%."
+18,E,yes,supported,numbers,False,,
+18,E,yes,supported,words,True,0.4,
+18,E,yes,supported,model,True,0.253,"Analysis of the data shows that conventional approaches cannot increase the number of cycles a battery can manage over its lifetime, but the physics-based approach increases the lifetime both in terms of years and number of cycles, as well as the revenue per year, increasing the possible lifetime revenue by 70%."
+19,E,no,wrong number,numbers,True,40,
+19,E,no,wrong number,words,True,0.75,
+19,E,no,wrong number,model,True,0.071,"Analysis of the data shows that conventional approaches cannot increase the number of cycles a battery can manage over its lifetime, but the physics-based approach increases the lifetime both in terms of years and number of cycles, as well as the revenue per year, increasing the possible lifetime revenue by 70%."
+20,E,no,not mentioned,numbers,False,,
+20,E,no,not mentioned,words,True,0.571,
+20,E,no,not mentioned,model,True,0.0,The results confirm the conclusions of previous simulations and show that this approach can increase revenue by 20% whilst simultaneously decreasing degradation by 30% compared to existing methods.
+21,F,yes,supported,numbers,False,,
+21,F,yes,supported,words,True,0.625,
+21,F,yes,supported,model,False,0.998,"While the addition of 950 ppm water has no evident impact on capacity retention (96% after 2000 cycles), the addition of 2300 ppm water or 6000 ppm water shows a distinct capacity fade, attributed to a significant loss of lithium inventory and increased resistivity due to irreversible reactions of the water with lithiated Gr."
+22,F,yes,supported,numbers,False,,
+22,F,yes,supported,words,True,0.5,
+22,F,yes,supported,model,True,0.01,A significant thickening of the SEI on Gr is observed as the water concentration is increased.
+23,F,no,exaggeration,numbers,False,,
+23,F,no,exaggeration,words,True,0.5,
+23,F,no,exaggeration,model,True,0.006,"In this work, the potential of using the non-hydrolyzing salt LiFSI is explored with respect to its performance in Li-ion capacitor cells based on activated carbon (AC) and pre-lithiated graphite (Gr)."
+24,F,no,not mentioned,numbers,False,,
+24,F,no,not mentioned,words,True,0.5,
+24,F,no,not mentioned,model,True,0.001,A significant thickening of the SEI on Gr is observed as the water concentration is increased.
+25,G,yes,supported,numbers,False,,
+25,G,yes,supported,words,True,0.571,
+25,G,yes,supported,model,False,0.992,"NMC811/graphite retained approximately 99.7% of its initial discharge capacity at 0.3C and 1C, decreasing to 72.3% at 2C and 63.5% at 3C, while LCO/graphite retained only 11.1% at 2C."
+26,G,yes,supported,numbers,False,,
+26,G,yes,supported,words,True,0.75,
+26,G,yes,supported,model,False,0.997,"NRA revealed maximum lithium accumulation in graphite anodes at 2C for both chemistries, supported by SEM observations of granular surface deposits."
+27,G,no,wrong number,numbers,True,83.5,
+27,G,no,wrong number,words,False,0.8,
+27,G,no,wrong number,model,True,0.09,"NMC811/graphite retained approximately 99.7% of its initial discharge capacity at 0.3C and 1C, decreasing to 72.3% at 2C and 63.5% at 3C, while LCO/graphite retained only 11.1% at 2C."
+28,G,no,wrong direction,numbers,False,,
+28,G,no,wrong direction,words,True,0.6,
+28,G,no,wrong direction,model,True,0.065,"NMC811/graphite retained approximately 99.7% of its initial discharge capacity at 0.3C and 1C, decreasing to 72.3% at 2C and 63.5% at 3C, while LCO/graphite retained only 11.1% at 2C."
+29,H,yes,supported,numbers,False,,
+29,H,yes,supported,words,True,0.571,
+29,H,yes,supported,model,False,0.969,"Across more than 1,000 cycles, we find that increasing electrolyte volume by just 1% or porosity by 5% can extend service life by over 30% without significantly affecting cell energy density."
+30,H,yes,supported,numbers,False,,
+30,H,yes,supported,words,True,0.333,
+30,H,yes,supported,model,True,0.011,"However, lithium excess, while boosting initial capacity, can accelerate failure if not supported by sufficient structural or ionic buffers."
+31,H,no,exaggeration,numbers,False,,
+31,H,no,exaggeration,words,True,0.286,
+31,H,no,exaggeration,model,True,0.005,"Across more than 1,000 cycles, we find that increasing electrolyte volume by just 1% or porosity by 5% can extend service life by over 30% without significantly affecting cell energy density."
+32,H,no,not mentioned,numbers,False,,
+32,H,no,not mentioned,words,True,0.714,
+32,H,no,not mentioned,model,True,0.0,"However, lithium excess, while boosting initial capacity, can accelerate failure if not supported by sufficient structural or ionic buffers."
+33,I,yes,supported,numbers,False,,
+33,I,yes,supported,words,False,0.833,
+33,I,yes,supported,model,False,0.999,"Here, we simulate a 1 MWh grid battery system consisting of 18900 individual cells, each represented by a separate electrochemical model, as well as the thermal management system and power electronic converters."
+34,I,yes,supported,numbers,False,,
+34,I,yes,supported,words,True,0.4,
+34,I,yes,supported,model,False,0.998,"Instead, the variation in degradation rate of individual cells dominates the system behaviour over the lifetime."
+35,I,no,wrong direction,numbers,False,,
+35,I,no,wrong direction,words,True,0.75,
+35,I,no,wrong direction,model,True,0.001,"The importance of careful thermal management system control is demonstrated, with proportional control improving overall efficiency by 5 %-pts over on-off methods, also increasing the total usable energy of the battery by 5 %-pts after 10 years."
+36,I,no,not mentioned,numbers,False,,
+36,I,no,not mentioned,words,True,0.222,
+36,I,no,not mentioned,model,True,0.0,"Simulations of the impact of cell-to-cell variability, thermal effects, and degradation effects were run for up to 10000 cycles and 10 years."
+37,J,yes,supported,numbers,False,,
+37,J,yes,supported,words,True,0.625,
+37,J,yes,supported,model,False,0.992,"Depending on the complexity, ageing models with 1, 2 or 3 parameters respectively required data from at least 9, 11 or 13 cells for a consistent fit."
+38,J,yes,supported,numbers,False,,
+38,J,yes,supported,words,True,0.111,
+38,J,yes,supported,model,True,0.076,Ageing of lithium-ion batteries results in irreversible reduction in performance.
+39,J,no,wrong number,numbers,True,15,
+39,J,no,wrong number,words,False,0.875,
+39,J,no,wrong number,model,True,0.035,"Depending on the complexity, ageing models with 1, 2 or 3 parameters respectively required data from at least 9, 11 or 13 cells for a consistent fit."
+40,J,no,exaggeration,numbers,False,,
+40,J,no,exaggeration,words,True,0.714,
+40,J,no,exaggeration,model,True,0.0,"Researchers need to know the minimum number of cells they should test to give an accurate representation of population variability, since testing many cells is expensive."
