@@ -73,4 +73,8 @@ pytest
 jupyter notebook experiment.ipynb
 ```
 
+To try the checks on your own text, run `streamlit run app.py`:
+
+![The page, showing the three checks' answers and the closest sentence highlighted](figures/page.png)
+
 The first run downloads the language model (568 MB). [results.csv](results.csv) has all 120 answers, and [abstracts.csv](data/abstracts.csv) links to every paper. The abstracts are arXiv metadata, which is [CC0](https://info.arxiv.org/help/api/tou.html); only broken symbols were cleaned up.

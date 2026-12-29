@@ -143,3 +143,16 @@ def test_every_check_answers_every_practice_claim():
     assert len(answers) == 8 * 3
     assert (answers.groupby("id")["check"].nunique() == 3).all()
     assert answers["flagged"].isin([True, False]).all()
+
+
+# The page
+
+def test_page_gives_reasons_and_never_says_false():
+    from streamlit.testing.v1 import AppTest
+    page = AppTest.from_file("app.py", default_timeout=60).run()
+    page.button[0].click().run()
+    assert not page.exception
+    text = " ".join(part.value for part in [*page.markdown, *page.warning, *page.success, *page.caption])
+    assert "21 isn’t in the source." in text
+    assert "No support found in this text" in text
+    assert "false" not in text.lower()
