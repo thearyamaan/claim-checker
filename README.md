@@ -28,7 +28,7 @@ Take this invented abstract:
 - **Practice:** 8 claims from 2 other abstracts, used to fix bugs and choose settings.
 - Supported claims are reworded, not copied. Each unsupported claim changes one thing, and its note says what.
 - The abstracts are arXiv metadata, which is [CC0](https://info.arxiv.org/help/api/tou.html). Only broken symbols were cleaned up.
-- A second person has not labelled the claims yet.
+- **Second opinion:** before the test, a friend labelled all 40 test claims, seeing only the abstracts and claims. [Those labels](data/friend_labels.csv) match on 36 of 40 (Cohen's kappa 0.80). Of the four misses, three are wrong direction (claims 15, 28 and 35) and one is an exaggeration (claim 4).
 
 ## The checks
 
