@@ -34,9 +34,9 @@ Three checks look for these:
 
 - **Test:** 40 claims from 10 arXiv abstracts, 20 supported and 20 not, with 5 of each unsupported kind. Supported claims are reworded, not copied. Each unsupported claim changes one thing.
 - **Practice:** 8 claims from 2 other abstracts, used to find bugs and choose the words cutoff.
-- **Second opinion:** before the test, a friend labelled all 40 test claims, seeing only the abstracts and claims. [Those labels](data/friend_labels.csv) match on 36 of 40 (Cohen's kappa 0.80). No claim or label was changed afterwards.
+- **Second opinion:** before the test, Ishana Sahoo labelled all 40 test claims, seeing only the abstracts and claims. [Her labels](data/friend_labels.csv) match on 36 of 40 (Cohen's kappa 0.80). No claim or label was changed afterwards.
 
-The friend missed three wrong direction claims (15, 28 and 35) and one exaggeration (4), whose wording is open to two readings. The language model flagged all four.
+The four differences are three wrong direction claims (15, 28 and 35) and one exaggeration (4), whose wording is open to two readings. The language model flagged all four.
 
 ## Results
 
@@ -63,7 +63,7 @@ Flagging a claim when either the numbers check or the language model does would 
 
 - 40 claims, one topic, and abstracts only. With 5 claims of each kind, the grid is a hint.
 - The claims were all written for this test, so they may not be like the mistakes people make in real papers.
-- One friend gave the second opinion.
+- One person, who knows me, gave the second opinion.
 - The numbers check reads digits only, not words such as "three".
 
 ## How to run it
