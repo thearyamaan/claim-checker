@@ -64,8 +64,8 @@ elif pressed:
     show_answer(words, "Words", share < WORDS_CUTOFF,
                 f"{share:.0%} of the claim's main words are in the source. Below {WORDS_CUTOFF:.1%} is flagged.")
     show_answer(language, "Language model", model["flagged"],
-                "No sentence in the source leads to the claim." if model["flagged"]
-                else "The highlighted sentence leads to the claim.")
+                "The model found no sentence that supports the claim." if model["flagged"]
+                else "The model thinks the highlighted sentence supports the claim.")
 
     st.subheader("Closest sentence")
     st.write("The language model's best match is highlighted, so you can judge for yourself.")
