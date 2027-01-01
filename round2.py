@@ -38,7 +38,7 @@ def likely_range(hits, total, z=1.96):
     middle = share + z**2 / (2 * total)
     spread = z * (share * (1 - share) / total + z**2 / (4 * total**2)) ** 0.5
     low, high = [(middle + side * spread) / (1 + z**2 / total) for side in (-1, 1)]
-    return f"{low:.0%} to {high:.0%}"
+    return f"{max(low, 0):.0%} to {high:.0%}"
 
 
 def table(results):

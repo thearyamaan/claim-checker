@@ -1,0 +1,925 @@
+id,paper,supported,kind,check,flagged,detail,sentence,set
+1,C01,no,wrong direction,numbers,False,,,new claims
+1,C01,no,wrong direction,words,True,0.667,,new claims
+1,C01,no,wrong direction,model,True,0.02,"A case study with the so-validated model shows that the operating window, i.e. maximum and minimum state of charge, has the largest impact on SEI growth, while the influence of the applied current is almost negligible.",new claims
+1,C01,no,wrong direction,pair,True,,,new claims
+2,C01,yes,supported,numbers,False,,,new claims
+2,C01,yes,supported,words,True,0.6,,new claims
+2,C01,yes,supported,model,False,0.993,"A case study with the so-validated model shows that the operating window, i.e. maximum and minimum state of charge, has the largest impact on SEI growth, while the influence of the applied current is almost negligible.",new claims
+2,C01,yes,supported,pair,False,,,new claims
+3,C01,no,not mentioned,numbers,False,,,new claims
+3,C01,no,not mentioned,words,True,0.333,,new claims
+3,C01,no,not mentioned,model,True,0.001,"Thereby the presented model is a promising approach to better understand, quantify and predict aging of lithium-ion batteries.",new claims
+3,C01,no,not mentioned,pair,True,,,new claims
+4,C01,yes,supported,numbers,False,,,new claims
+4,C01,yes,supported,words,True,0.375,,new claims
+4,C01,yes,supported,model,True,0.001,"In this article, a physical model is used to predict capacity fade caused by solid-electrolyte interphase (SEI) growth in 62 automotive cells, aged with 28 different protocols.",new claims
+4,C01,yes,supported,pair,True,,,new claims
+5,C02,no,exaggeration,numbers,False,,,new claims
+5,C02,no,exaggeration,words,True,0.5,,new claims
+5,C02,no,exaggeration,model,True,0.006,"The work predicts capacity fade trajectories of a NMC-based lithium-ion cell under both calendar and combined calendar-cyclic ageing, using a P2D electrochemical-thermal-degradation model.",new claims
+5,C02,no,exaggeration,pair,True,,,new claims
+6,C02,no,wrong number,numbers,True,24,,new claims
+6,C02,no,wrong number,words,True,0.714,,new claims
+6,C02,no,wrong number,model,True,0.001,"The work predicts state-of-health (SoH), remaining-useful-life (RUL) and internal degradation modes of the cell -- under 81 combinations of temperature (10 °C, 25 °C, 40 °C), C-rate (0.1 C, 0.3 C and 1.0 C), rest SoC (10%, 60%, and 100%) and DoD (50%, 70%, and 90%)--using PyBaMM.",new claims
+6,C02,no,wrong number,pair,True,,,new claims
+7,C02,yes,supported,numbers,False,,,new claims
+7,C02,yes,supported,words,True,0.4,,new claims
+7,C02,yes,supported,model,False,0.978,"The work predicts state-of-health (SoH), remaining-useful-life (RUL) and internal degradation modes of the cell -- under 81 combinations of temperature (10 °C, 25 °C, 40 °C), C-rate (0.1 C, 0.3 C and 1.0 C), rest SoC (10%, 60%, and 100%) and DoD (50%, 70%, and 90%)--using PyBaMM.",new claims
+7,C02,yes,supported,pair,False,,,new claims
+8,C02,yes,supported,numbers,False,,,new claims
+8,C02,yes,supported,words,True,0.375,,new claims
+8,C02,yes,supported,model,True,0.05,"The model demonstrates sub-linear, linear, and sup-linear/accelerated capacity fade based on the usage conditions.",new claims
+8,C02,yes,supported,pair,True,,,new claims
+9,C03,yes,supported,numbers,False,,,new claims
+9,C03,yes,supported,words,True,0.556,,new claims
+9,C03,yes,supported,model,True,0.002,Quantitative standard curves based on neutron transmission attenuation reveal a clear electrolyte dry-out threshold at 3.18 g Ah-1 and the two stages evolutions of EI during cell aging were quantified.,new claims
+9,C03,yes,supported,pair,True,,,new claims
+10,C03,no,not mentioned,numbers,False,,,new claims
+10,C03,no,not mentioned,words,True,0.5,,new claims
+10,C03,no,not mentioned,model,True,0.0,"Assumed pore-drying does not occur, the SEI signal of the electrodes can be quantitatively decoupled during ageing.",new claims
+10,C03,no,not mentioned,pair,True,,,new claims
+11,C03,no,wrong direction,numbers,False,,,new claims
+11,C03,no,wrong direction,words,True,0.4,,new claims
+11,C03,no,wrong direction,model,True,0.003,"Further analysis, including operando cyclic aging, reveals that the neutron transmission below the saturation reference is due to the enrichment of hydrogen nuclei within the solid-electrolyte interphase.",new claims
+11,C03,no,wrong direction,pair,True,,,new claims
+12,C03,yes,supported,numbers,False,,,new claims
+12,C03,yes,supported,words,True,0.5,,new claims
+12,C03,yes,supported,model,True,0.069,"In this study, we employ neutron imaging with sufficient spatial resolution ~150 um and large field of view 20x20 cm2 to quantitatively resolve the electrolyte inventory and distribution within LiFePO4/graphite pouch cells under high-temperature accelerated aging.",new claims
+12,C03,yes,supported,pair,True,,,new claims
+13,C04,yes,supported,numbers,False,,,new claims
+13,C04,yes,supported,words,True,0.417,,new claims
+13,C04,yes,supported,model,False,0.997,"We believe that copper appears to act as a glue that binds the electrode together and prevents the electronic isolation of silicon particles, thereby decreasing capacity loss.",new claims
+13,C04,yes,supported,pair,False,,,new claims
+14,C04,no,wrong direction,numbers,False,,,new claims
+14,C04,no,wrong direction,words,True,0.5,,new claims
+14,C04,no,wrong direction,model,True,0.013,"Between 3C and C/8 discharge rates, the available cell energy decreased by 8% and 18% for 40 nm copper-coated silicon and equivalent silicon thin-film electrodes, respectively.",new claims
+14,C04,no,wrong direction,pair,True,,,new claims
+15,C04,yes,supported,numbers,False,,,new claims
+15,C04,yes,supported,words,False,0.857,,new claims
+15,C04,yes,supported,model,False,0.939,"Copper-coated silicon thin-film electrodes also show higher cycling efficiency, resulting in lower capacity fade, than equivalent silicon thin-film electrodes.",new claims
+15,C04,yes,supported,pair,False,,,new claims
+16,C04,no,exaggeration,numbers,False,,,new claims
+16,C04,no,exaggeration,words,True,0.75,,new claims
+16,C04,no,exaggeration,model,True,0.003,"We believe that copper appears to act as a glue that binds the electrode together and prevents the electronic isolation of silicon particles, thereby decreasing capacity loss.",new claims
+16,C04,no,exaggeration,pair,True,,,new claims
+17,C05,yes,supported,numbers,False,,,new claims
+17,C05,yes,supported,words,True,0.6,,new claims
+17,C05,yes,supported,model,False,0.998,"In addition, it is found that some of the recoverable lost capacity is attributed to the lateral lithium non-uniformity within the electrodes.",new claims
+17,C05,yes,supported,pair,False,,,new claims
+18,C05,no,wrong number,numbers,True,180,,new claims
+18,C05,no,wrong number,words,False,0.857,,new claims
+18,C05,no,wrong number,model,True,0.0,"Considering cell-to-cell inconsistencies, an average test error of 16.84% ± 1.87% (mean absolute percentage error) for cycle life prediction is achieved by gradient boosting regressor given information from the first 80 cycles.",new claims
+18,C05,no,wrong number,pair,True,,,new claims
+19,C05,no,not mentioned,numbers,False,,,new claims
+19,C05,no,not mentioned,words,True,0.25,,new claims
+19,C05,no,not mentioned,model,True,0.0,Battery health assessment and recuperation play a crucial role in the utilization of second-life Li-ion batteries.,new claims
+19,C05,no,not mentioned,pair,True,,,new claims
+20,C05,yes,supported,numbers,False,,,new claims
+20,C05,yes,supported,words,False,0.889,,new claims
+20,C05,yes,supported,model,False,0.997,"This paper presents aging and reconditioning experiments of 62 commercial high-energy type lithium iron phosphate (LFP) cells, which supplement existing datasets of high-power LFP cells.",new claims
+20,C05,yes,supported,pair,False,,,new claims
+21,C06,yes,supported,numbers,False,,,new claims
+21,C06,yes,supported,words,True,0.714,,new claims
+21,C06,yes,supported,model,False,0.991,"At last, the PIM method has discovered that the cell aged gradually under normal loading rates but deteriorated rapidly under fast loading conditions.",new claims
+21,C06,yes,supported,pair,False,,,new claims
+22,C06,no,exaggeration,numbers,False,,,new claims
+22,C06,no,exaggeration,words,True,0.4,,new claims
+22,C06,no,exaggeration,model,True,0.002,"Overall, LiFePO4 batteries perform more robustly and consistently than (LiNiCoAlO2) cells under varying loading conditions.",new claims
+22,C06,no,exaggeration,pair,True,,,new claims
+23,C06,no,wrong direction,numbers,False,,,new claims
+23,C06,no,wrong direction,words,True,0.556,,new claims
+23,C06,no,wrong direction,model,True,0.007,"Overall, LiFePO4 batteries perform more robustly and consistently than (LiNiCoAlO2) cells under varying loading conditions.",new claims
+23,C06,no,wrong direction,pair,True,,,new claims
+24,C06,yes,supported,numbers,False,,,new claims
+24,C06,yes,supported,words,True,0.375,,new claims
+24,C06,yes,supported,model,False,0.956,"This paper developed a battery cell degradation testing model that used two types of lithium-ions (Li-ion) battery cells, namely lithium nickel cobalt aluminium oxides (LiNiCoAlO2) and lithium iron phosphate (LiFePO4), to evaluate internal degradation during loading conditions.",new claims
+24,C06,yes,supported,pair,False,,,new claims
+25,C07,no,wrong number,numbers,False,,,new claims
+25,C07,no,wrong number,words,True,0.667,,new claims
+25,C07,no,wrong number,model,True,0.001,"Here we show, through an epidemiological study of 1,114 EVs spanning five manufacturers and 375 days, that battery health reporting is fundamentally unreliable: real capacity differences of 12-25% exist within every model, but BMS SOH fails to track them, with correlations ranging from ρ = 0.10 (non-significant) to ρ = 0.62 only under restrictive filtering, while 384 vehicles do not expose SOH at all.",new claims
+25,C07,no,wrong number,pair,True,,,new claims
+26,C07,yes,supported,numbers,False,,,new claims
+26,C07,yes,supported,words,True,0.667,,new claims
+26,C07,yes,supported,model,False,0.994,"A manufacturer-independent electrochemical marker achieves 74-89% degradation classification accuracy across all platforms without requiring BMS data, and a controlled laboratory validation on cells identical to those in the fleet confirms that partial-voltage-window charge measurements track reference capacity with ρ > 0.80 across all 60 voltage windows (p < 0.001).",new claims
+26,C07,yes,supported,pair,False,,,new claims
+27,C07,yes,supported,numbers,False,,,new claims
+27,C07,yes,supported,words,True,0.667,,new claims
+27,C07,yes,supported,model,False,0.988,"Here we show, through an epidemiological study of 1,114 EVs spanning five manufacturers and 375 days, that battery health reporting is fundamentally unreliable: real capacity differences of 12-25% exist within every model, but BMS SOH fails to track them, with correlations ranging from ρ = 0.10 (non-significant) to ρ = 0.62 only under restrictive filtering, while 384 vehicles do not expose SOH at all.",new claims
+27,C07,yes,supported,pair,False,,,new claims
+28,C07,no,exaggeration,numbers,False,,,new claims
+28,C07,no,exaggeration,words,True,0.556,,new claims
+28,C07,no,exaggeration,model,True,0.038,"Here we show, through an epidemiological study of 1,114 EVs spanning five manufacturers and 375 days, that battery health reporting is fundamentally unreliable: real capacity differences of 12-25% exist within every model, but BMS SOH fails to track them, with correlations ranging from ρ = 0.10 (non-significant) to ρ = 0.62 only under restrictive filtering, while 384 vehicles do not expose SOH at all.",new claims
+28,C07,no,exaggeration,pair,True,,,new claims
+29,C08,yes,supported,numbers,False,,,new claims
+29,C08,yes,supported,words,True,0.636,,new claims
+29,C08,yes,supported,model,False,0.997,The method finds the reference voltage curve and charging rate of a particular smartphone model from the data and then compares the curve and rate of an individual user with the model reference curve.,new claims
+29,C08,yes,supported,pair,False,,,new claims
+30,C08,no,not mentioned,numbers,False,,,new claims
+30,C08,no,not mentioned,words,True,0.375,,new claims
+30,C08,no,not mentioned,model,True,0.0,It is the fundamental property of smartphone batteries that diminishes as the battery ages and is charged/discharged.,new claims
+30,C08,no,not mentioned,pair,True,,,new claims
+31,C08,yes,supported,numbers,False,,,new claims
+31,C08,yes,supported,words,True,0.6,,new claims
+31,C08,yes,supported,model,True,0.005,"For some models, the median capacity loss exceeded 20% with the inter-quartile range being over 20 pp.",new claims
+31,C08,yes,supported,pair,True,,,new claims
+32,C08,no,wrong number,numbers,True,35,,new claims
+32,C08,no,wrong number,words,False,0.875,,new claims
+32,C08,no,wrong number,model,True,0.001,"After analyzing a large data set, we report that 55% of all devices and at least one device in 330 out of 357 unique device models lost some of their FCC.",new claims
+32,C08,no,wrong number,pair,True,,,new claims
+33,C09,yes,supported,numbers,False,,,new claims
+33,C09,yes,supported,words,True,0.625,,new claims
+33,C09,yes,supported,model,False,0.991,"Here, we propose a thermally modulated charging protocol (TMCP) by active thermal switching for XFC, i.e., retaining the battery heat during XFC with the switch OFF for boosting the kinetics to avoid lithium plating while dissipating the heat after XFC with the switch ON for reducing side reactions.",new claims
+33,C09,yes,supported,pair,False,,,new claims
+34,C09,no,wrong number,numbers,True,"1,500",,new claims
+34,C09,no,wrong number,words,True,0.667,,new claims
+34,C09,no,wrong number,model,False,0.905,Our proposed TMCP strategy enables XFC of commercial high-energy-density LIBs with charge time <15 min and >500 cycles while simultaneously beating other targets set by US Department of energy (discharge energy density > 180 Wh/kg and capacity loss < 4.5%).,new claims
+34,C09,no,wrong number,pair,True,,,new claims
+35,C09,yes,supported,numbers,False,,,new claims
+35,C09,yes,supported,words,True,0.714,,new claims
+35,C09,yes,supported,model,False,0.984,"Further, we develop a thermal switch based on shape memory alloy and demonstrate the feasibility of integrating our TMCP in commercial battery thermal management system.",new claims
+35,C09,yes,supported,pair,False,,,new claims
+36,C09,no,exaggeration,numbers,False,,,new claims
+36,C09,no,exaggeration,words,True,0.444,,new claims
+36,C09,no,exaggeration,model,True,0.001,One of the biggest challenges to enable XFC for lithium-ion batteries (LIBs) is to avoid lithium plating.,new claims
+36,C09,no,exaggeration,pair,True,,,new claims
+37,C10,no,wrong direction,numbers,False,,,new claims
+37,C10,no,wrong direction,words,False,0.857,,new claims
+37,C10,no,wrong direction,model,True,0.012,"It transpires that calendar ageing drives battery degradation, whereas cycle ageing has less impact.",new claims
+37,C10,no,wrong direction,pair,True,,,new claims
+38,C10,no,not mentioned,numbers,False,,,new claims
+38,C10,no,not mentioned,words,True,0.125,,new claims
+38,C10,no,not mentioned,model,True,0.0,"We optimised the controller towards minimum degradation and electricity costs over its lifetime, while ensuring the delivery of frequency control services compliant with regulatory requirements.",new claims
+38,C10,no,not mentioned,pair,True,,,new claims
+39,C10,yes,supported,numbers,False,,,new claims
+39,C10,yes,supported,words,True,0.75,,new claims
+39,C10,yes,supported,model,False,0.996,"Optimal investment in battery energy storage systems, taking into account degradation, sizing and control, is crucial for the deployment of battery storage, of which providing frequency control is one of the major applications.",new claims
+39,C10,yes,supported,pair,False,,,new claims
+40,C10,yes,supported,numbers,False,,,new claims
+40,C10,yes,supported,words,True,0.667,,new claims
+40,C10,yes,supported,model,False,0.988,"Results showed that a battery rated at 1.6 MW, 1.6 MWh has the highest net present value, yet this configuration is only profitable if costs are low enough or in case future frequency control prices do not decline too much.",new claims
+40,C10,yes,supported,pair,False,,,new claims
+1,S02,yes,supported,numbers,False,,,chatbots' facts
+1,S02,yes,supported,words,False,1.0,,chatbots' facts
+1,S02,yes,supported,model,False,0.997,"Laboratory battery tests provide the main empirical basis for battery performance and degradation studies, but their operating patterns do not directly represent field duty profiles.",chatbots' facts
+1,S02,yes,supported,pair,False,,,chatbots' facts
+2,S02,yes,supported,numbers,False,,,chatbots' facts
+2,S02,yes,supported,words,True,0.667,,chatbots' facts
+2,S02,yes,supported,model,True,0.029,"Laboratory battery tests provide the main empirical basis for battery performance and degradation studies, but their operating patterns do not directly represent field duty profiles.",chatbots' facts
+2,S02,yes,supported,pair,True,,,chatbots' facts
+3,S02,yes,supported,numbers,False,,,chatbots' facts
+3,S02,yes,supported,words,True,0.6,,chatbots' facts
+3,S02,yes,supported,model,False,0.997,"This paper quantifies the gap by comparing six accessible evidence sources covering controlled cycling, drive-cycle testing, dynamic cycling, NMC811 laboratory ageing, a real electric-vehicle charging trace, and fleet-scale electric-vehicle state-of-health (SOH) data.",chatbots' facts
+3,S02,yes,supported,pair,False,,,chatbots' facts
+4,S02,yes,supported,numbers,False,,,chatbots' facts
+4,S02,yes,supported,words,False,0.895,,chatbots' facts
+4,S02,yes,supported,model,False,0.992,"This paper quantifies the gap by comparing six accessible evidence sources covering controlled cycling, drive-cycle testing, dynamic cycling, NMC811 laboratory ageing, a real electric-vehicle charging trace, and fleet-scale electric-vehicle state-of-health (SOH) data.",chatbots' facts
+4,S02,yes,supported,pair,False,,,chatbots' facts
+5,S02,yes,supported,numbers,False,,,chatbots' facts
+5,S02,yes,supported,words,False,0.8,,chatbots' facts
+5,S02,yes,supported,model,True,0.019,"This paper quantifies the gap by comparing six accessible evidence sources covering controlled cycling, drive-cycle testing, dynamic cycling, NMC811 laboratory ageing, a real electric-vehicle charging trace, and fleet-scale electric-vehicle state-of-health (SOH) data.",chatbots' facts
+5,S02,yes,supported,pair,True,,,chatbots' facts
+6,S02,yes,supported,numbers,False,,,chatbots' facts
+6,S02,yes,supported,words,False,0.833,,chatbots' facts
+6,S02,yes,supported,model,False,0.992,"The representative single-segment DSI ranges from 0.630 for the field source trace and 0.699 for NASA to 2.936 for Oxford and 2.855 for Imperial, while usage C-rate ranges from 0.14-0.40 for Imperial, NASA, Stanford, and Hyundai to 2.00 for Oxford.",chatbots' facts
+6,S02,yes,supported,pair,False,,,chatbots' facts
+7,S02,yes,supported,numbers,False,,,chatbots' facts
+7,S02,yes,supported,words,True,0.75,,chatbots' facts
+7,S02,yes,supported,model,False,0.992,"The representative single-segment DSI ranges from 0.630 for the field source trace and 0.699 for NASA to 2.936 for Oxford and 2.855 for Imperial, while usage C-rate ranges from 0.14-0.40 for Imperial, NASA, Stanford, and Hyundai to 2.00 for Oxford.",chatbots' facts
+7,S02,yes,supported,pair,False,,,chatbots' facts
+8,S02,yes,supported,numbers,False,,,chatbots' facts
+8,S02,yes,supported,words,False,0.8,,chatbots' facts
+8,S02,yes,supported,model,True,0.142,"Long-term ageing also differs: the 80 percent retention region occurs near 351 NASA cycles, 6292 Oxford checkpoints, and 1019 Stanford cycles.",chatbots' facts
+8,S02,yes,supported,pair,True,,,chatbots' facts
+9,S02,yes,supported,numbers,False,,,chatbots' facts
+9,S02,yes,supported,words,False,1.0,,chatbots' facts
+9,S02,yes,supported,model,False,0.982,"Long-term ageing also differs: the 80 percent retention region occurs near 351 NASA cycles, 6292 Oxford checkpoints, and 1019 Stanford cycles.",chatbots' facts
+9,S02,yes,supported,pair,False,,,chatbots' facts
+10,S02,yes,supported,numbers,False,,,chatbots' facts
+10,S02,yes,supported,words,False,1.0,,chatbots' facts
+10,S02,yes,supported,model,False,0.997,Field operation further shows a median use intensity of 137.2 km/day and 56.9 percent of charges ending at or above 95 percent SOC.,chatbots' facts
+10,S02,yes,supported,pair,False,,,chatbots' facts
+11,S02,yes,supported,numbers,False,,,chatbots' facts
+11,S02,yes,supported,words,False,0.833,,chatbots' facts
+11,S02,yes,supported,model,False,0.995,Field operation further shows a median use intensity of 137.2 km/day and 56.9 percent of charges ending at or above 95 percent SOC.,chatbots' facts
+11,S02,yes,supported,pair,False,,,chatbots' facts
+12,S03,yes,supported,numbers,False,,,chatbots' facts
+12,S03,yes,supported,words,True,0.636,,chatbots' facts
+12,S03,yes,supported,model,False,0.997,"Degradation-aware scheduling of building batteries needs an aging model that remains accurate for long-term operation, is physically admissible, and is cheap enough to sit inside second-resolution nonlinear optimization.",chatbots' facts
+12,S03,yes,supported,pair,False,,,chatbots' facts
+13,S03,yes,supported,numbers,False,,,chatbots' facts
+13,S03,yes,supported,words,False,0.8,,chatbots' facts
+13,S03,yes,supported,model,False,0.997,"We calibrate a single-particle model with electrolyte (SPMe) on yearly battery aging dataset, selecting ethylene-carbonate (EC) reaction-limited solid-electrolyte-interphase growth and stress-driven active-material loss, and distil it by physics-informed symbolic regression (PIML-SR) into a four-parameter SOH equation driven by elapsed time, cumulative SOC² and cumulative C-rate².",chatbots' facts
+13,S03,yes,supported,pair,False,,,chatbots' facts
+14,S03,yes,supported,numbers,False,,,chatbots' facts
+14,S03,yes,supported,words,False,0.778,,chatbots' facts
+14,S03,yes,supported,model,False,0.991,"We calibrate a single-particle model with electrolyte (SPMe) on yearly battery aging dataset, selecting ethylene-carbonate (EC) reaction-limited solid-electrolyte-interphase growth and stress-driven active-material loss, and distil it by physics-informed symbolic regression (PIML-SR) into a four-parameter SOH equation driven by elapsed time, cumulative SOC² and cumulative C-rate².",chatbots' facts
+14,S03,yes,supported,pair,False,,,chatbots' facts
+15,S03,yes,supported,numbers,False,,,chatbots' facts
+15,S03,yes,supported,words,False,1.0,,chatbots' facts
+15,S03,yes,supported,model,False,0.993,"The frozen equation passes four physics gates and, run fully open loop over the 47,908-point real battery aging trajectory, reaches an SOH RMSE of 1.30%, against 9.15 and 5.55% for LSTM and Transformer surrogates.",chatbots' facts
+15,S03,yes,supported,pair,False,,,chatbots' facts
+16,S03,no,exaggeration,numbers,False,,,chatbots' facts
+16,S03,no,exaggeration,words,True,0.429,,chatbots' facts
+16,S03,no,exaggeration,model,True,0.013,"The frozen equation passes four physics gates and, run fully open loop over the 47,908-point real battery aging trajectory, reaches an SOH RMSE of 1.30%, against 9.15 and 5.55% for LSTM and Transformer surrogates.",chatbots' facts
+16,S03,no,exaggeration,pair,True,,,chatbots' facts
+17,S05,yes,supported,numbers,False,,,chatbots' facts
+17,S05,yes,supported,words,False,0.857,,chatbots' facts
+17,S05,yes,supported,model,False,0.994,Lithium plating during fast charging is a critical degradation mechanism that accelerates capacity fade and can trigger catastrophic safety failures.,chatbots' facts
+17,S05,yes,supported,pair,False,,,chatbots' facts
+18,S05,yes,supported,numbers,False,,,chatbots' facts
+18,S05,yes,supported,words,False,0.857,,chatbots' facts
+18,S05,yes,supported,model,False,0.993,Lithium plating during fast charging is a critical degradation mechanism that accelerates capacity fade and can trigger catastrophic safety failures.,chatbots' facts
+18,S05,yes,supported,pair,False,,,chatbots' facts
+19,S05,yes,supported,numbers,False,,,chatbots' facts
+19,S05,yes,supported,words,True,0.75,,chatbots' facts
+19,S05,yes,supported,model,False,0.998,Lithium plating during fast charging is a critical degradation mechanism that accelerates capacity fade and can trigger catastrophic safety failures.,chatbots' facts
+19,S05,yes,supported,pair,False,,,chatbots' facts
+20,S05,yes,supported,numbers,False,,,chatbots' facts
+20,S05,yes,supported,words,False,0.9,,chatbots' facts
+20,S05,yes,supported,model,False,0.997,"Recent work has shown that plating onset can manifest in incremental-capacity analysis as an additional high-voltage feature above 4.0 V, often appearing as a secondary peak or shoulder distinct from the main intercalation peak complex; however, conventional methods for computing dQ/dV rely on finite differencing with filtering, which amplifies sensor noise and introduces bias in feature location.",chatbots' facts
+20,S05,yes,supported,pair,False,,,chatbots' facts
+21,S05,yes,supported,numbers,False,,,chatbots' facts
+21,S05,yes,supported,words,False,0.875,,chatbots' facts
+21,S05,yes,supported,model,False,0.992,"Recent work has shown that plating onset can manifest in incremental-capacity analysis as an additional high-voltage feature above 4.0 V, often appearing as a secondary peak or shoulder distinct from the main intercalation peak complex; however, conventional methods for computing dQ/dV rely on finite differencing with filtering, which amplifies sensor noise and introduces bias in feature location.",chatbots' facts
+21,S05,yes,supported,pair,False,,,chatbots' facts
+22,S05,yes,supported,numbers,False,,,chatbots' facts
+22,S05,yes,supported,words,False,0.846,,chatbots' facts
+22,S05,yes,supported,model,False,0.997,"In this paper, we propose a Gaussian Process (GP) framework for lithium plating detection by directly modeling the charge-voltage relationship Q(V) as a stochastic process with calibrated uncertainty.",chatbots' facts
+22,S05,yes,supported,pair,False,,,chatbots' facts
+23,S05,yes,supported,numbers,False,,,chatbots' facts
+23,S05,yes,supported,words,False,1.0,,chatbots' facts
+23,S05,yes,supported,model,True,0.005,"Experimental validation on Li-ion coin cells across a range of C-rates (0.2C-1C) and temperatures (0-40 °C) demonstrates that the GP-based method reliably resolves distinct high-voltage secondary peak features under low-temperature, high-rate charging, while correctly reporting no features in non-plating cases.",chatbots' facts
+23,S05,yes,supported,pair,True,,,chatbots' facts
+24,S05,yes,supported,numbers,False,,,chatbots' facts
+24,S05,yes,supported,words,False,0.929,,chatbots' facts
+24,S05,yes,supported,model,False,0.906,"The framework provides three key benefits: (i) noise-aware inference with hyperparameters learned from data, (ii) closed-form derivatives with credible intervals for uncertainty quantification, and (iii) scalability to online variants suitable for embedded BMS.",chatbots' facts
+24,S05,yes,supported,pair,False,,,chatbots' facts
+25,S08,no,wrong number,numbers,False,,,chatbots' facts
+25,S08,no,wrong number,words,False,0.889,,chatbots' facts
+25,S08,no,wrong number,model,True,0.008,"Here, we use an aromatic polyimide (~320 mAh/g of reversible capacity) to explore how a redox-active conductive polymer can affect cell performance.",chatbots' facts
+25,S08,no,wrong number,pair,True,,,chatbots' facts
+26,S08,no,wrong direction,numbers,False,,,chatbots' facts
+26,S08,no,wrong direction,words,False,0.875,,chatbots' facts
+26,S08,no,wrong direction,model,False,0.986,"The compositional features that improve interfacial interactions and mechanical properties can often impart electronic conductivity and redox activity to these polymers, which are generally seen as beneficial to cell performance.",chatbots' facts
+26,S08,no,wrong direction,pair,False,,,chatbots' facts
+27,S08,yes,supported,numbers,False,,,chatbots' facts
+27,S08,yes,supported,words,False,1.0,,chatbots' facts
+27,S08,yes,supported,model,True,0.0,"More critically, we show that progressive degradation of the redox behavior of the polymer leads to the release of extra Li+ into the cell, which can give the false perception of good performance even under conditions of poor stability.",chatbots' facts
+27,S08,yes,supported,pair,True,,,chatbots' facts
+28,S08,yes,supported,numbers,False,,,chatbots' facts
+28,S08,yes,supported,words,False,1.0,,chatbots' facts
+28,S08,yes,supported,model,True,0.001,"More critically, we show that progressive degradation of the redox behavior of the polymer leads to the release of extra Li+ into the cell, which can give the false perception of good performance even under conditions of poor stability.",chatbots' facts
+28,S08,yes,supported,pair,True,,,chatbots' facts
+29,S08,yes,supported,numbers,False,,,chatbots' facts
+29,S08,yes,supported,words,True,0.75,,chatbots' facts
+29,S08,yes,supported,model,False,0.995,"More critically, we show that progressive degradation of the redox behavior of the polymer leads to the release of extra Li+ into the cell, which can give the false perception of good performance even under conditions of poor stability.",chatbots' facts
+29,S08,yes,supported,pair,False,,,chatbots' facts
+30,S08,yes,supported,numbers,False,,,chatbots' facts
+30,S08,yes,supported,words,True,0.714,,chatbots' facts
+30,S08,yes,supported,model,False,0.998,"More critically, we show that progressive degradation of the redox behavior of the polymer leads to the release of extra Li+ into the cell, which can give the false perception of good performance even under conditions of poor stability.",chatbots' facts
+30,S08,yes,supported,pair,False,,,chatbots' facts
+31,S08,yes,supported,numbers,False,,,chatbots' facts
+31,S08,yes,supported,words,False,0.833,,chatbots' facts
+31,S08,yes,supported,model,False,0.976,"More critically, we show that progressive degradation of the redox behavior of the polymer leads to the release of extra Li+ into the cell, which can give the false perception of good performance even under conditions of poor stability.",chatbots' facts
+31,S08,yes,supported,pair,False,,,chatbots' facts
+32,S08,yes,supported,numbers,False,,,chatbots' facts
+32,S08,yes,supported,words,False,1.0,,chatbots' facts
+32,S08,yes,supported,model,False,0.995,"Our work suggests that redox-active conductive binders can sometimes be detrimental to cell performance, and that works evaluating new polymers must include careful experimental validation under realistic conditions.",chatbots' facts
+32,S08,yes,supported,pair,False,,,chatbots' facts
+33,S08,yes,supported,numbers,False,,,chatbots' facts
+33,S08,yes,supported,words,False,0.8,,chatbots' facts
+33,S08,yes,supported,model,False,0.881,"Our work suggests that redox-active conductive binders can sometimes be detrimental to cell performance, and that works evaluating new polymers must include careful experimental validation under realistic conditions.",chatbots' facts
+33,S08,yes,supported,pair,False,,,chatbots' facts
+34,S09,yes,supported,numbers,False,,,chatbots' facts
+34,S09,yes,supported,words,True,0.727,,chatbots' facts
+34,S09,yes,supported,model,False,0.912,"After parameterizing a physics-based digital-twin for three different dominant degradation patterns within the same chemistry (NMC), we introduce a novel metric for evaluating the benefit and associated harm of V2G services: throughput gained versus days lost (TvD) and show its strong relationship to the ratio of loss of lithium inventory (LLI) due to calendar aging to the total LLI (LLI_Cal/LLI).",chatbots' facts
+34,S09,yes,supported,pair,False,,,chatbots' facts
+35,S09,yes,supported,numbers,False,,,chatbots' facts
+35,S09,yes,supported,words,True,0.7,,chatbots' facts
+35,S09,yes,supported,model,False,0.984,"After parameterizing a physics-based digital-twin for three different dominant degradation patterns within the same chemistry (NMC), we introduce a novel metric for evaluating the benefit and associated harm of V2G services: throughput gained versus days lost (TvD) and show its strong relationship to the ratio of loss of lithium inventory (LLI) due to calendar aging to the total LLI (LLI_Cal/LLI).",chatbots' facts
+35,S09,yes,supported,pair,False,,,chatbots' facts
+36,S09,yes,supported,numbers,False,,,chatbots' facts
+36,S09,yes,supported,words,True,0.6,,chatbots' facts
+36,S09,yes,supported,model,False,0.996,"After parameterizing a physics-based digital-twin for three different dominant degradation patterns within the same chemistry (NMC), we introduce a novel metric for evaluating the benefit and associated harm of V2G services: throughput gained versus days lost (TvD) and show its strong relationship to the ratio of loss of lithium inventory (LLI) due to calendar aging to the total LLI (LLI_Cal/LLI).",chatbots' facts
+36,S09,yes,supported,pair,False,,,chatbots' facts
+37,S09,no,exaggeration,numbers,False,,,chatbots' facts
+37,S09,no,exaggeration,words,True,0.667,,chatbots' facts
+37,S09,no,exaggeration,model,False,0.965,"This paper substantiates the advantages of providing load-shifting V2G services when the battery is aging, primarily due to calendar aging mechanisms (active degradation mechanisms while the battery is not used).",chatbots' facts
+37,S09,no,exaggeration,pair,False,,,chatbots' facts
+38,S09,yes,supported,numbers,False,,,chatbots' facts
+38,S09,yes,supported,words,True,0.636,,chatbots' facts
+38,S09,yes,supported,model,False,0.994,"After parameterizing a physics-based digital-twin for three different dominant degradation patterns within the same chemistry (NMC), we introduce a novel metric for evaluating the benefit and associated harm of V2G services: throughput gained versus days lost (TvD) and show its strong relationship to the ratio of loss of lithium inventory (LLI) due to calendar aging to the total LLI (LLI_Cal/LLI).",chatbots' facts
+38,S09,yes,supported,pair,False,,,chatbots' facts
+39,S14,yes,supported,numbers,False,,,chatbots' facts
+39,S14,yes,supported,words,False,0.818,,chatbots' facts
+39,S14,yes,supported,model,True,0.001,"We develop a physics-based model to describe degradation during battery cycling under various protocols and storage conditions, with varying check-up (CU) frequencies.",chatbots' facts
+39,S14,yes,supported,pair,True,,,chatbots' facts
+40,S14,yes,supported,numbers,False,,,chatbots' facts
+40,S14,yes,supported,words,False,0.875,,chatbots' facts
+40,S14,yes,supported,model,False,0.996,"We develop a physics-based model to describe degradation during battery cycling under various protocols and storage conditions, with varying check-up (CU) frequencies.",chatbots' facts
+40,S14,yes,supported,pair,False,,,chatbots' facts
+41,S14,yes,supported,numbers,False,,,chatbots' facts
+41,S14,yes,supported,words,False,0.857,,chatbots' facts
+41,S14,yes,supported,model,False,0.992,"The model can disentangle basic degradation mechanisms, such as the growth of the Solid-Electrolyte Interphase (SEI), from silicon mechanisms, such as particle cracking, SEI growth on cracks, and loss of active material (LAM).",chatbots' facts
+41,S14,yes,supported,pair,False,,,chatbots' facts
+42,S14,yes,supported,numbers,False,,,chatbots' facts
+42,S14,yes,supported,words,True,0.75,,chatbots' facts
+42,S14,yes,supported,model,False,0.956,"We develop a physics-based model to describe degradation during battery cycling under various protocols and storage conditions, with varying check-up (CU) frequencies.",chatbots' facts
+42,S14,yes,supported,pair,False,,,chatbots' facts
+43,S14,yes,supported,numbers,False,,,chatbots' facts
+43,S14,yes,supported,words,True,0.667,,chatbots' facts
+43,S14,yes,supported,model,False,0.96,"We investigate the impact of CUs on the observed storage degradation and the reason behind the increased degradation in batteries, including silicon in the anode.",chatbots' facts
+43,S14,yes,supported,pair,False,,,chatbots' facts
+44,S14,yes,supported,numbers,False,,,chatbots' facts
+44,S14,yes,supported,words,False,0.833,,chatbots' facts
+44,S14,yes,supported,model,False,0.816,"We develop a physics-based model to describe degradation during battery cycling under various protocols and storage conditions, with varying check-up (CU) frequencies.",chatbots' facts
+44,S14,yes,supported,pair,False,,,chatbots' facts
+45,S14,yes,supported,numbers,False,,,chatbots' facts
+45,S14,yes,supported,words,False,0.8,,chatbots' facts
+45,S14,yes,supported,model,False,0.997,"Additionally, we relate the observed degradation to operating conditions, enabling future optimization of battery use and design.",chatbots' facts
+45,S14,yes,supported,pair,False,,,chatbots' facts
+46,S18,yes,supported,numbers,False,,,chatbots' facts
+46,S18,yes,supported,words,False,0.875,,chatbots' facts
+46,S18,yes,supported,model,True,0.182,"In this study, we demonstrate that ultrasonic speed decreases with the degradation of the capacity of an LFP prismatic cell.",chatbots' facts
+46,S18,yes,supported,pair,True,,,chatbots' facts
+47,S18,yes,supported,numbers,False,,,chatbots' facts
+47,S18,yes,supported,words,False,0.923,,chatbots' facts
+47,S18,yes,supported,model,True,0.0,We propose that the reduction of binder stiffness can be a primary cause of the change in ultrasonic speed during battery ageing.,chatbots' facts
+47,S18,yes,supported,pair,True,,,chatbots' facts
+48,S18,yes,supported,numbers,False,,,chatbots' facts
+48,S18,yes,supported,words,False,0.909,,chatbots' facts
+48,S18,yes,supported,model,False,0.915,We propose that the reduction of binder stiffness can be a primary cause of the change in ultrasonic speed during battery ageing.,chatbots' facts
+48,S18,yes,supported,pair,False,,,chatbots' facts
+49,S18,yes,supported,numbers,False,,,chatbots' facts
+49,S18,yes,supported,words,False,0.833,,chatbots' facts
+49,S18,yes,supported,model,False,0.988,This work brings new insights into ultrasonic SoH estimation techniques.,chatbots' facts
+49,S18,yes,supported,pair,False,,,chatbots' facts
+50,S19,yes,supported,numbers,False,,,chatbots' facts
+50,S19,yes,supported,words,False,1.0,,chatbots' facts
+50,S19,yes,supported,model,False,0.99,"Decisions across services are coupled through shared battery system capacity, constrained by system operator energy management rules, and further shaped by product-specific technical requirements that govern system operation, degradation, and lifetime profitability.",chatbots' facts
+50,S19,yes,supported,pair,False,,,chatbots' facts
+51,S19,yes,supported,numbers,False,,,chatbots' facts
+51,S19,yes,supported,words,False,1.0,,chatbots' facts
+51,S19,yes,supported,model,False,0.989,"Decisions across services are coupled through shared battery system capacity, constrained by system operator energy management rules, and further shaped by product-specific technical requirements that govern system operation, degradation, and lifetime profitability.",chatbots' facts
+51,S19,yes,supported,pair,False,,,chatbots' facts
+52,S19,yes,supported,numbers,False,,,chatbots' facts
+52,S19,yes,supported,words,False,1.0,,chatbots' facts
+52,S19,yes,supported,model,False,0.995,"Decisions across services are coupled through shared battery system capacity, constrained by system operator energy management rules, and further shaped by product-specific technical requirements that govern system operation, degradation, and lifetime profitability.",chatbots' facts
+52,S19,yes,supported,pair,False,,,chatbots' facts
+53,S19,yes,supported,numbers,False,,,chatbots' facts
+53,S19,yes,supported,words,False,0.909,,chatbots' facts
+53,S19,yes,supported,model,False,0.996,This paper presents an ageing-aware receding-horizon framework for co-optimising multi-service stacking that explicitly captures product-specific characteristics and state-of-energy compliance rules.,chatbots' facts
+53,S19,yes,supported,pair,False,,,chatbots' facts
+54,S19,yes,supported,numbers,False,,,chatbots' facts
+54,S19,yes,supported,words,False,1.0,,chatbots' facts
+54,S19,yes,supported,model,True,0.002,"The framework is applied to the Great Britain market, where storage operators can stack electricity trading with multiple dynamic frequency response services procured through the newly introduced 'Enduring Auction Capability' platform under energy management requirements imposed by the National Energy System Operator.",chatbots' facts
+54,S19,yes,supported,pair,True,,,chatbots' facts
+55,S19,yes,supported,numbers,False,,,chatbots' facts
+55,S19,yes,supported,words,False,1.0,,chatbots' facts
+55,S19,yes,supported,model,False,0.988,"Using real market data, we demonstrate that degradation modelling, discount rate, and battery ageing jointly govern both lifetime value and optimal stacking strategy.",chatbots' facts
+55,S19,yes,supported,pair,False,,,chatbots' facts
+56,S19,yes,supported,numbers,False,,,chatbots' facts
+56,S19,yes,supported,words,False,1.0,,chatbots' facts
+56,S19,yes,supported,model,False,0.991,"Accounting for ageing increases lifetime revenue by up to 32% relative to a degradation-agnostic benchmark, while higher-fidelity ageing modelling can provide a further revenue improvement of up to 16% over simpler formulations.",chatbots' facts
+56,S19,yes,supported,pair,False,,,chatbots' facts
+57,S21,yes,supported,numbers,False,,,chatbots' facts
+57,S21,yes,supported,words,False,1.0,,chatbots' facts
+57,S21,yes,supported,model,False,0.996,"Smart charging of Electric Vehicles (EVs) reduces operating costs, allows more sustainable battery usage, and promotes the rise of electric mobility.",chatbots' facts
+57,S21,yes,supported,pair,False,,,chatbots' facts
+58,S21,no,merged terms,numbers,False,,,chatbots' facts
+58,S21,no,merged terms,words,False,1.0,,chatbots' facts
+58,S21,no,merged terms,model,False,0.988,"Smart charging of Electric Vehicles (EVs) reduces operating costs, allows more sustainable battery usage, and promotes the rise of electric mobility.",chatbots' facts
+58,S21,no,merged terms,pair,False,,,chatbots' facts
+59,S21,yes,supported,numbers,False,,,chatbots' facts
+59,S21,yes,supported,words,True,0.667,,chatbots' facts
+59,S21,yes,supported,model,False,0.993,"Today, however, uncoordinated charging, e.g. governed by users' habits, is still the norm.",chatbots' facts
+59,S21,yes,supported,pair,False,,,chatbots' facts
+60,S21,yes,supported,numbers,False,,,chatbots' facts
+60,S21,yes,supported,words,False,0.778,,chatbots' facts
+60,S21,yes,supported,model,False,0.998,Using typical on-board sensor data we concisely model and validate an EV battery.,chatbots' facts
+60,S21,yes,supported,pair,False,,,chatbots' facts
+61,S21,yes,supported,numbers,False,,,chatbots' facts
+61,S21,yes,supported,words,False,0.818,,chatbots' facts
+61,S21,yes,supported,model,True,0.428,"The results show that i) the temperature dependence of battery aging requires precise thermal models for charging power greater than 7 kW, ii) disregarding battery aging underestimates EVs' operating costs by approx.",chatbots' facts
+61,S21,yes,supported,pair,True,,,chatbots' facts
+62,S21,yes,supported,numbers,False,,,chatbots' facts
+62,S21,yes,supported,words,False,1.0,,chatbots' facts
+62,S21,yes,supported,model,False,0.986,"The results show that i) the temperature dependence of battery aging requires precise thermal models for charging power greater than 7 kW, ii) disregarding battery aging underestimates EVs' operating costs by approx.",chatbots' facts
+62,S21,yes,supported,pair,False,,,chatbots' facts
+63,S21,yes,supported,numbers,False,,,chatbots' facts
+63,S21,yes,supported,words,False,1.0,,chatbots' facts
+63,S21,yes,supported,model,False,0.997,"30%, and iii) the profitability of Vehicle-to-Grid (V2G) services based on bidirectional power flow, e.g. energy arbitrage, depends on battery aging costs and the electricity price spread.",chatbots' facts
+63,S21,yes,supported,pair,False,,,chatbots' facts
+64,S21,yes,supported,numbers,False,,,chatbots' facts
+64,S21,yes,supported,words,True,0.625,,chatbots' facts
+64,S21,yes,supported,model,False,0.996,"The results show that i) the temperature dependence of battery aging requires precise thermal models for charging power greater than 7 kW, ii) disregarding battery aging underestimates EVs' operating costs by approx.",chatbots' facts
+64,S21,yes,supported,pair,False,,,chatbots' facts
+65,S21,yes,supported,numbers,False,,,chatbots' facts
+65,S21,yes,supported,words,True,0.714,,chatbots' facts
+65,S21,yes,supported,model,False,0.955,"We aim to estimate the expenses inherent with smart charging, e.g. battery aging costs, and give suggestions for further research.",chatbots' facts
+65,S21,yes,supported,pair,False,,,chatbots' facts
+66,S24,yes,supported,numbers,False,,,chatbots' facts
+66,S24,yes,supported,words,True,0.667,,chatbots' facts
+66,S24,yes,supported,model,False,0.769,"It is shown that continuously occurring electrolyte-reduction reaction on freshly-exposed electrode surfaces during lithiation/delithiation cycles causes the lowering of cycling efficiency, and hence, capacity fade in well-cycled silicon anodes in lithium-ion batteries.",chatbots' facts
+66,S24,yes,supported,pair,False,,,chatbots' facts
+67,S24,yes,supported,numbers,False,,,chatbots' facts
+67,S24,yes,supported,words,True,0.667,,chatbots' facts
+67,S24,yes,supported,model,True,0.457,"It is shown that continuously occurring electrolyte-reduction reaction on freshly-exposed electrode surfaces during lithiation/delithiation cycles causes the lowering of cycling efficiency, and hence, capacity fade in well-cycled silicon anodes in lithium-ion batteries.",chatbots' facts
+67,S24,yes,supported,pair,True,,,chatbots' facts
+68,S24,yes,supported,numbers,False,,,chatbots' facts
+68,S24,yes,supported,words,False,0.778,,chatbots' facts
+68,S24,yes,supported,model,False,0.995,"Using galvanostatic lithiation/delithiation data from multiple cycles on a Li/Si half-cell, a methodology to separate the charge due to the main reaction (lithiation/delithiation of Si) from the side-reaction (electrolyte-reduction) is presented.",chatbots' facts
+68,S24,yes,supported,pair,False,,,chatbots' facts
+69,S24,yes,supported,numbers,False,,,chatbots' facts
+69,S24,yes,supported,words,False,0.8,,chatbots' facts
+69,S24,yes,supported,model,False,0.924,"Among the three formulations, the electrolyte containing EC:DEC with the FEC additive exhibits the lowest coulombic losses due to side-reactions, followed by PC, and EC:DEC without the FEC additive (i.e., EC:DEC + FEC > PC > EC:DEC).",chatbots' facts
+69,S24,yes,supported,pair,False,,,chatbots' facts
+70,S24,no,wrong direction,numbers,False,,,chatbots' facts
+70,S24,no,wrong direction,words,False,0.818,,chatbots' facts
+70,S24,no,wrong direction,model,True,0.001,"The importance of estimating side-reaction rates on a well-cycled electrode is discussed in the context of self-discharge, capacity fade, development of battery management system algorithms and precise mathematical modeling of lithium-ion batteries.",chatbots' facts
+70,S24,no,wrong direction,pair,True,,,chatbots' facts
+71,S24,yes,supported,numbers,False,,,chatbots' facts
+71,S24,yes,supported,words,False,0.889,,chatbots' facts
+71,S24,yes,supported,model,False,0.985,"The importance of estimating side-reaction rates on a well-cycled electrode is discussed in the context of self-discharge, capacity fade, development of battery management system algorithms and precise mathematical modeling of lithium-ion batteries.",chatbots' facts
+71,S24,yes,supported,pair,False,,,chatbots' facts
+72,S25,yes,supported,numbers,False,,,chatbots' facts
+72,S25,yes,supported,words,False,0.917,,chatbots' facts
+72,S25,yes,supported,model,False,0.998,"""Anode-free"" lithium-metal batteries promise significantly higher energy density than conventional graphite-based lithium-ion batteries; however, lithium dendrite growth can lead to internal short circuits with associated safety risks.",chatbots' facts
+72,S25,yes,supported,pair,False,,,chatbots' facts
+73,S25,yes,supported,numbers,False,,,chatbots' facts
+73,S25,yes,supported,words,False,0.8,,chatbots' facts
+73,S25,yes,supported,model,False,0.984,"""Anode-free"" lithium-metal batteries promise significantly higher energy density than conventional graphite-based lithium-ion batteries; however, lithium dendrite growth can lead to internal short circuits with associated safety risks.",chatbots' facts
+73,S25,yes,supported,pair,False,,,chatbots' facts
+74,S25,yes,supported,numbers,False,,,chatbots' facts
+74,S25,yes,supported,words,False,0.833,,chatbots' facts
+74,S25,yes,supported,model,True,0.24,"While porous current collectors can suppress dendrite growth, optimal porosity and composition remain unknown.",chatbots' facts
+74,S25,yes,supported,pair,True,,,chatbots' facts
+75,S25,yes,supported,numbers,False,,,chatbots' facts
+75,S25,yes,supported,words,False,1.0,,chatbots' facts
+75,S25,yes,supported,model,False,0.995,"Here, we show that the temperature during vapor phase dealloying (VPD) of alpha-brass (Cu63Zn37) controls the surface Zn concentration, decreasing from 8 percent to below 1 percent from 500 to 800 degrees C.",chatbots' facts
+75,S25,yes,supported,pair,False,,,chatbots' facts
+76,S25,no,wrong referent,numbers,False,,,chatbots' facts
+76,S25,no,wrong referent,words,False,0.778,,chatbots' facts
+76,S25,no,wrong referent,model,False,0.988,"A battery cell maintains greater than 90 percent Coulombic efficiency (CE) over 100 cycles when the Zn content is the lowest, whereas the higher-Zn samples degraded to approximately 70 percent CE.",chatbots' facts
+76,S25,no,wrong referent,pair,False,,,chatbots' facts
+77,S25,yes,supported,numbers,False,,,chatbots' facts
+77,S25,yes,supported,words,False,1.0,,chatbots' facts
+77,S25,yes,supported,model,False,0.989,"The difference in surface composition has hence dramatic effects on battery performance, and our results demonstrate how precise compositional control enables stable lithium-metal battery operation, establishing about 1 atomic percent surface Zn as optimal for preventing capacity fading and uniform lithium plating, while establishing predictive relationships between processing temperature and surface composition.",chatbots' facts
+77,S25,yes,supported,pair,False,,,chatbots' facts
+78,S25,yes,supported,numbers,False,,,chatbots' facts
+78,S25,yes,supported,words,False,0.889,,chatbots' facts
+78,S25,yes,supported,model,False,0.991,"The difference in surface composition has hence dramatic effects on battery performance, and our results demonstrate how precise compositional control enables stable lithium-metal battery operation, establishing about 1 atomic percent surface Zn as optimal for preventing capacity fading and uniform lithium plating, while establishing predictive relationships between processing temperature and surface composition.",chatbots' facts
+78,S25,yes,supported,pair,False,,,chatbots' facts
+79,S28,yes,supported,numbers,False,,,chatbots' facts
+79,S28,yes,supported,words,False,0.8,,chatbots' facts
+79,S28,yes,supported,model,False,0.99,This work presents an end to end framework for motion aware battery health assessment in quadrotors.,chatbots' facts
+79,S28,yes,supported,pair,False,,,chatbots' facts
+80,S28,yes,supported,numbers,False,,,chatbots' facts
+80,S28,yes,supported,words,False,0.909,,chatbots' facts
+80,S28,yes,supported,model,False,0.995,"We first design a wide range current sensing module to capture motion specific current profiles during real flights, preserving transient features.",chatbots' facts
+80,S28,yes,supported,pair,False,,,chatbots' facts
+81,S28,yes,supported,numbers,False,,,chatbots' facts
+81,S28,yes,supported,words,False,0.875,,chatbots' facts
+81,S28,yes,supported,model,False,0.995,"In parallel, a high fidelity battery model is calibrated using reference performance tests and a metaheuristic based on a degradation coupled electrochemical model.By simulating measured flight loads in the calibrated model, we systematically resolve how different flight motions translate into degradation modes loss of lithium inventory and loss of active material as well as internal side reactions.",chatbots' facts
+81,S28,yes,supported,pair,False,,,chatbots' facts
+82,S28,yes,supported,numbers,False,,,chatbots' facts
+82,S28,yes,supported,words,False,0.818,,chatbots' facts
+82,S28,yes,supported,model,False,0.998,"The results demonstrate that even when two flight profiles consume the same average energy, their transient load structures can drive different degradation pathways, emphasizing the need for motion-aware battery management that balances efficiency with battery degradation.",chatbots' facts
+82,S28,yes,supported,pair,False,,,chatbots' facts
+83,S29,yes,supported,numbers,False,,,chatbots' facts
+83,S29,yes,supported,words,False,1.0,,chatbots' facts
+83,S29,yes,supported,model,False,0.997,"This study proposes a unified framework for battery ageing analysis based on continuous representations of voltage-capacity and capacity-cycle trajectories learned from heterogeneous public datasets (NASA, CALCE, ISU-ILCC).",chatbots' facts
+83,S29,yes,supported,pair,False,,,chatbots' facts
+84,S29,yes,supported,numbers,False,,,chatbots' facts
+84,S29,yes,supported,words,False,0.909,,chatbots' facts
+84,S29,yes,supported,model,False,0.994,"This study proposes a unified framework for battery ageing analysis based on continuous representations of voltage-capacity and capacity-cycle trajectories learned from heterogeneous public datasets (NASA, CALCE, ISU-ILCC).",chatbots' facts
+84,S29,yes,supported,pair,False,,,chatbots' facts
+85,S29,yes,supported,numbers,False,,,chatbots' facts
+85,S29,yes,supported,words,False,1.0,,chatbots' facts
+85,S29,yes,supported,model,False,0.985,"Across more than 250 cells, statistically significant correlations between knee onset and end-of-life (Pearson 0.75-0.84) are observed.",chatbots' facts
+85,S29,yes,supported,pair,False,,,chatbots' facts
+86,S29,yes,supported,numbers,False,,,chatbots' facts
+86,S29,yes,supported,words,False,1.0,,chatbots' facts
+86,S29,yes,supported,model,False,0.977,"Early-life models provide increasingly stable RUL predictions as the number of observed cycles increases, with meaningful predictive performance emerging within the first 5-20 cycles and remain robust under cross-dataset domain shift.",chatbots' facts
+86,S29,yes,supported,pair,False,,,chatbots' facts
+87,S29,yes,supported,numbers,False,,,chatbots' facts
+87,S29,yes,supported,words,False,0.833,,chatbots' facts
+87,S29,yes,supported,model,False,0.989,"Early-life models provide increasingly stable RUL predictions as the number of observed cycles increases, with meaningful predictive performance emerging within the first 5-20 cycles and remain robust under cross-dataset domain shift.",chatbots' facts
+87,S29,yes,supported,pair,False,,,chatbots' facts
+88,S29,yes,supported,numbers,False,,,chatbots' facts
+88,S29,yes,supported,words,False,1.0,,chatbots' facts
+88,S29,yes,supported,model,False,0.987,"Early-life models provide increasingly stable RUL predictions as the number of observed cycles increases, with meaningful predictive performance emerging within the first 5-20 cycles and remain robust under cross-dataset domain shift.",chatbots' facts
+88,S29,yes,supported,pair,False,,,chatbots' facts
+89,S06,yes,supported,numbers,False,,,chatbots' facts
+89,S06,yes,supported,words,True,0.714,,chatbots' facts
+89,S06,yes,supported,model,False,0.971,"In the example, ten parameters were varied jointly in 1,320 simulated fleets of 100 lithium iron phosphate grid storage systems, each serving until its energy capacity fell to 80% of its initial value or the 25-year simulation ended.",chatbots' facts
+89,S06,yes,supported,pair,False,,,chatbots' facts
+90,S06,yes,supported,numbers,False,,,chatbots' facts
+90,S06,yes,supported,words,True,0.625,,chatbots' facts
+90,S06,yes,supported,model,False,0.994,"In the example, ten parameters were varied jointly in 1,320 simulated fleets of 100 lithium iron phosphate grid storage systems, each serving until its energy capacity fell to 80% of its initial value or the 25-year simulation ended.",chatbots' facts
+90,S06,yes,supported,pair,False,,,chatbots' facts
+91,S06,yes,supported,numbers,False,,,chatbots' facts
+91,S06,yes,supported,words,False,0.833,,chatbots' facts
+91,S06,yes,supported,model,True,0.013,"In the example, ten parameters were varied jointly in 1,320 simulated fleets of 100 lithium iron phosphate grid storage systems, each serving until its energy capacity fell to 80% of its initial value or the 25-year simulation ended.",chatbots' facts
+91,S06,yes,supported,pair,True,,,chatbots' facts
+92,S06,yes,supported,numbers,False,,,chatbots' facts
+92,S06,yes,supported,words,True,0.25,,chatbots' facts
+92,S06,yes,supported,model,False,0.756,"Changing the outcome changed the priorities: variation in aging among systems mattered more for early retirement than for average service, and discharge duration affected the tradeoff between service and revenue.",chatbots' facts
+92,S06,yes,supported,pair,False,,,chatbots' facts
+93,S06,yes,supported,numbers,False,,,chatbots' facts
+93,S06,yes,supported,words,True,0.583,,chatbots' facts
+93,S06,yes,supported,model,False,0.993,Calendar-aging curves with equal loss after one year at fixed conditions could still produce service lives differing by several years.,chatbots' facts
+93,S06,yes,supported,pair,False,,,chatbots' facts
+94,S06,no,not mentioned,numbers,False,,,chatbots' facts
+94,S06,no,not mentioned,words,True,0.333,,chatbots' facts
+94,S06,no,not mentioned,model,True,0.003,"Changing the outcome changed the priorities: variation in aging among systems mattered more for early retirement than for average service, and discharge duration affected the tradeoff between service and revenue.",chatbots' facts
+94,S06,no,not mentioned,pair,True,,,chatbots' facts
+95,S06,no,not mentioned,numbers,False,,,chatbots' facts
+95,S06,no,not mentioned,words,True,0.167,,chatbots' facts
+95,S06,no,not mentioned,model,True,0.003,Calendar-aging curves with equal loss after one year at fixed conditions could still produce service lives differing by several years.,chatbots' facts
+95,S06,no,not mentioned,pair,True,,,chatbots' facts
+96,S06,yes,supported,numbers,False,,,chatbots' facts
+96,S06,yes,supported,words,True,0.429,,chatbots' facts
+96,S06,yes,supported,model,True,0.068,"Changing the outcome changed the priorities: variation in aging among systems mattered more for early retirement than for average service, and discharge duration affected the tradeoff between service and revenue.",chatbots' facts
+96,S06,yes,supported,pair,True,,,chatbots' facts
+97,S07,yes,supported,numbers,False,,,chatbots' facts
+97,S07,yes,supported,words,False,0.875,,chatbots' facts
+97,S07,yes,supported,model,False,0.997,"This study investigates degradation in 21700-type cells with NCM cathodes and graphite/SiOx anodes under cyclic aging, using in operando neutron diffraction, neutron depth profiling, and X-ray computed tomography.",chatbots' facts
+97,S07,yes,supported,pair,False,,,chatbots' facts
+98,S07,yes,supported,numbers,False,,,chatbots' facts
+98,S07,yes,supported,words,True,0.5,,chatbots' facts
+98,S07,yes,supported,model,True,0.02,"This study investigates degradation in 21700-type cells with NCM cathodes and graphite/SiOx anodes under cyclic aging, using in operando neutron diffraction, neutron depth profiling, and X-ray computed tomography.",chatbots' facts
+98,S07,yes,supported,pair,True,,,chatbots' facts
+99,S07,yes,supported,numbers,False,,,chatbots' facts
+99,S07,yes,supported,words,True,0.769,,chatbots' facts
+99,S07,yes,supported,model,False,0.975,"This study investigates degradation in 21700-type cells with NCM cathodes and graphite/SiOx anodes under cyclic aging, using in operando neutron diffraction, neutron depth profiling, and X-ray computed tomography.",chatbots' facts
+99,S07,yes,supported,pair,False,,,chatbots' facts
+100,S07,yes,supported,numbers,False,,,chatbots' facts
+100,S07,yes,supported,words,True,0.571,,chatbots' facts
+100,S07,yes,supported,model,True,0.022,"Prolonged cycling causes lithium loss, observed on the cathode side as reduced NCM unit cell change during cycling.",chatbots' facts
+100,S07,yes,supported,pair,True,,,chatbots' facts
+101,S07,yes,supported,numbers,False,,,chatbots' facts
+101,S07,yes,supported,words,False,0.889,,chatbots' facts
+101,S07,yes,supported,model,True,0.003,"Diffraction data confirm this through shifts in the LiC12 transition and LiC6 onset to lower capacities, requiring less lithium to trigger the transitions.",chatbots' facts
+101,S07,yes,supported,pair,True,,,chatbots' facts
+102,S07,yes,supported,numbers,False,,,chatbots' facts
+102,S07,yes,supported,words,True,0.714,,chatbots' facts
+102,S07,yes,supported,model,True,0.099,"Prolonged cycling causes lithium loss, observed on the cathode side as reduced NCM unit cell change during cycling.",chatbots' facts
+102,S07,yes,supported,pair,True,,,chatbots' facts
+103,S07,yes,supported,numbers,False,,,chatbots' facts
+103,S07,yes,supported,words,True,0.6,,chatbots' facts
+103,S07,yes,supported,model,False,0.955,Differential voltage analysis during aging reveals not only lithium inventory loss but also active anode material loss.,chatbots' facts
+103,S07,yes,supported,pair,False,,,chatbots' facts
+104,S07,yes,supported,numbers,False,,,chatbots' facts
+104,S07,yes,supported,words,True,0.6,,chatbots' facts
+104,S07,yes,supported,model,True,0.006,"Lithium concentration profiles across electrode positions show depletion in the cathode, while elevated concentrations in the anode indicate increased solid-electrolyte interphase formation, suggesting lithium consumed from the cathode deposits on the anode side.",chatbots' facts
+104,S07,yes,supported,pair,True,,,chatbots' facts
+105,S07,yes,supported,numbers,False,,,chatbots' facts
+105,S07,yes,supported,words,True,0.692,,chatbots' facts
+105,S07,yes,supported,model,False,0.997,"CT measurements show that intrinsic inhomogeneities inside the cells have a stronger influence on the macroscopic structure than aging-induced changes, indicating that the observed capacity fade primarily originates from microscopic degradation processes within the electrodes.",chatbots' facts
+105,S07,yes,supported,pair,False,,,chatbots' facts
+106,S10,yes,supported,numbers,False,,,chatbots' facts
+106,S10,yes,supported,words,True,0.583,,chatbots' facts
+106,S10,yes,supported,model,True,0.007,The model has been implemented into PyBaMM and made available as open source codes.,chatbots' facts
+106,S10,yes,supported,pair,True,,,chatbots' facts
+107,S10,yes,supported,numbers,False,,,chatbots' facts
+107,S10,yes,supported,words,True,0.5,,chatbots' facts
+107,S10,yes,supported,model,True,0.001,The model has been implemented into PyBaMM and made available as open source codes.,chatbots' facts
+107,S10,yes,supported,pair,True,,,chatbots' facts
+108,S10,yes,supported,numbers,False,,,chatbots' facts
+108,S10,yes,supported,words,False,0.909,,chatbots' facts
+108,S10,yes,supported,model,True,0.014,"Nickel-rich layered oxides have been widely used as positive electrode materials for high-energy-density lithium-ion batteries, but their degradation has severely affected cell performance, in particular at a high voltage and temperature.",chatbots' facts
+108,S10,yes,supported,pair,True,,,chatbots' facts
+109,S10,yes,supported,numbers,False,,,chatbots' facts
+109,S10,yes,supported,words,True,0.667,,chatbots' facts
+109,S10,yes,supported,model,False,0.989,"It is predicted that the loss of cyclable lithium (trapped in the degraded shell) leads to a shift in the stoichiometry range of the negative electrode but does not directly contribute to the capacity loss, and that the loss of positive electrode active materials dominates the fade of usable cell capacity in discharge.",chatbots' facts
+109,S10,yes,supported,pair,False,,,chatbots' facts
+110,S10,yes,supported,numbers,False,,,chatbots' facts
+110,S10,yes,supported,words,True,0.714,,chatbots' facts
+110,S10,yes,supported,model,True,0.013,The available capacity at a given current rate is further decreased by the additional resistance of the degraded shell layer.,chatbots' facts
+110,S10,yes,supported,pair,True,,,chatbots' facts
+111,S10,yes,supported,numbers,False,,,chatbots' facts
+111,S10,yes,supported,words,True,0.353,,chatbots' facts
+111,S10,yes,supported,model,True,0.014,"The change pattern of the state-of-charge curve provides information of more dimensions than the conventional capacity-fade curve, beneficial to the diagnosis of degradation modes.",chatbots' facts
+111,S10,yes,supported,pair,True,,,chatbots' facts
+112,S11,yes,supported,numbers,False,,,chatbots' facts
+112,S11,yes,supported,words,True,0.364,,chatbots' facts
+112,S11,yes,supported,model,True,0.021,"However, there are many different combinations of degradation mechanisms in lithium-ion batteries that can result in the same patterns of capacity and power fade, making it impossible to find a unique validated solution.",chatbots' facts
+112,S11,yes,supported,pair,True,,,chatbots' facts
+113,S11,yes,supported,numbers,False,,,chatbots' facts
+113,S11,yes,supported,words,True,0.286,,chatbots' facts
+113,S11,yes,supported,model,True,0.124,"This work proves that validating only against capacity and power fade is no longer sufficient, and state-of-the-art experimental and modelling degradation studies should include degradation mode analysis for validation in the future.",chatbots' facts
+113,S11,yes,supported,pair,True,,,chatbots' facts
+114,S11,yes,supported,numbers,False,,,chatbots' facts
+114,S11,yes,supported,words,False,0.909,,chatbots' facts
+114,S11,yes,supported,model,False,0.997,"Experimentally, degradation mode analysis involving measuring the loss of lithium inventory, loss of active material at both electrodes, and electrode drift/slippage has emerged as a state-of-the-art requirement for cell degradation studies.",chatbots' facts
+114,S11,yes,supported,pair,False,,,chatbots' facts
+115,S11,yes,supported,numbers,False,,,chatbots' facts
+115,S11,yes,supported,words,True,0.2,,chatbots' facts
+115,S11,yes,supported,model,False,0.982,"Recent years have witnessed a surge in lifetime prediction papers using physics-based, empirical, or data-driven models, most of which have been validated against the remaining capacity (capacity fade) and sometimes resistance (power fade).",chatbots' facts
+115,S11,yes,supported,pair,False,,,chatbots' facts
+116,S11,yes,supported,numbers,False,,,chatbots' facts
+116,S11,yes,supported,words,True,0.714,,chatbots' facts
+116,S11,yes,supported,model,False,0.976,"Experimentally, degradation mode analysis involving measuring the loss of lithium inventory, loss of active material at both electrodes, and electrode drift/slippage has emerged as a state-of-the-art requirement for cell degradation studies.",chatbots' facts
+116,S11,yes,supported,pair,False,,,chatbots' facts
+117,S11,yes,supported,numbers,False,,,chatbots' facts
+117,S11,yes,supported,words,True,0.538,,chatbots' facts
+117,S11,yes,supported,model,False,0.864,"We also showed how three models with different levels of complexity can all fit the remaining capacity and resistance well, but only the model with five coupled degradation mechanisms could also fit the degradation modes at all temperatures.",chatbots' facts
+117,S11,yes,supported,pair,False,,,chatbots' facts
+118,S11,yes,supported,numbers,False,,,chatbots' facts
+118,S11,yes,supported,words,True,0.333,,chatbots' facts
+118,S11,yes,supported,model,True,0.002,"We also showed how three models with different levels of complexity can all fit the remaining capacity and resistance well, but only the model with five coupled degradation mechanisms could also fit the degradation modes at all temperatures.",chatbots' facts
+118,S11,yes,supported,pair,True,,,chatbots' facts
+119,S12,yes,supported,numbers,False,,,chatbots' facts
+119,S12,yes,supported,words,True,0.692,,chatbots' facts
+119,S12,yes,supported,model,True,0.001,"We show, for example, that a same rate of SEI growth would cause faster capacity fade in LiFePO4 than in NMC cells, and that the perceived effects of aging depend on testing variables such as depth of discharge.",chatbots' facts
+119,S12,yes,supported,pair,True,,,chatbots' facts
+120,S12,yes,supported,numbers,False,,,chatbots' facts
+120,S12,yes,supported,words,True,0.286,,chatbots' facts
+120,S12,yes,supported,model,False,0.974,"During cycling of full-cells, only portions of the voltage profiles of the cathode and anode are accessible, leaving a reservoir of cyclable Li+ stored at both electrodes.",chatbots' facts
+120,S12,yes,supported,pair,False,,,chatbots' facts
+121,S12,yes,supported,numbers,False,,,chatbots' facts
+121,S12,yes,supported,words,True,0.556,,chatbots' facts
+121,S12,yes,supported,model,True,0.001,"We show, for example, that a same rate of SEI growth would cause faster capacity fade in LiFePO4 than in NMC cells, and that the perceived effects of aging depend on testing variables such as depth of discharge.",chatbots' facts
+121,S12,yes,supported,pair,True,,,chatbots' facts
+122,S12,yes,supported,numbers,False,,,chatbots' facts
+122,S12,yes,supported,words,True,0.5,,chatbots' facts
+122,S12,yes,supported,model,False,0.996,"We show, for example, that a same rate of SEI growth would cause faster capacity fade in LiFePO4 than in NMC cells, and that the perceived effects of aging depend on testing variables such as depth of discharge.",chatbots' facts
+122,S12,yes,supported,pair,False,,,chatbots' facts
+123,S12,yes,supported,numbers,False,,,chatbots' facts
+123,S12,yes,supported,words,True,0.545,,chatbots' facts
+123,S12,yes,supported,model,True,0.004,"During cycling of full-cells, only portions of the voltage profiles of the cathode and anode are accessible, leaving a reservoir of cyclable Li+ stored at both electrodes.",chatbots' facts
+123,S12,yes,supported,pair,True,,,chatbots' facts
+124,S12,no,not mentioned,numbers,False,,,chatbots' facts
+124,S12,no,not mentioned,words,True,0.5,,chatbots' facts
+124,S12,no,not mentioned,model,True,0.002,"We show, for example, that a same rate of SEI growth would cause faster capacity fade in LiFePO4 than in NMC cells, and that the perceived effects of aging depend on testing variables such as depth of discharge.",chatbots' facts
+124,S12,no,not mentioned,pair,True,,,chatbots' facts
+125,S12,yes,supported,numbers,False,,,chatbots' facts
+125,S12,yes,supported,words,True,0.5,,chatbots' facts
+125,S12,yes,supported,model,True,0.26,"We show, for example, that a same rate of SEI growth would cause faster capacity fade in LiFePO4 than in NMC cells, and that the perceived effects of aging depend on testing variables such as depth of discharge.",chatbots' facts
+125,S12,yes,supported,pair,True,,,chatbots' facts
+126,S12,yes,supported,numbers,False,,,chatbots' facts
+126,S12,yes,supported,words,True,0.364,,chatbots' facts
+126,S12,yes,supported,model,True,0.006,Simply measuring capacity may be insufficient to gauge the true extent of aging endured by Li-ion batteries.,chatbots' facts
+126,S12,yes,supported,pair,True,,,chatbots' facts
+127,S13,yes,supported,numbers,False,,,chatbots' facts
+127,S13,yes,supported,words,True,0.714,,chatbots' facts
+127,S13,yes,supported,model,False,0.883,"Here, we present a method that reconstructs the OCV curve continuously over the lifetime of a battery using the operational data of home storage field measurements over eight years.",chatbots' facts
+127,S13,yes,supported,pair,False,,,chatbots' facts
+128,S13,yes,supported,numbers,False,,,chatbots' facts
+128,S13,yes,supported,words,False,0.875,,chatbots' facts
+128,S13,yes,supported,model,False,0.881,"Here, we present a method that reconstructs the OCV curve continuously over the lifetime of a battery using the operational data of home storage field measurements over eight years.",chatbots' facts
+128,S13,yes,supported,pair,False,,,chatbots' facts
+129,S13,yes,supported,numbers,False,,,chatbots' facts
+129,S13,yes,supported,words,True,0.5,,chatbots' facts
+129,S13,yes,supported,model,False,0.98,"We show that low-dynamic operational phases, such as the overnight household supply with electricity, are suitable for recreating quasi OCV curves.",chatbots' facts
+129,S13,yes,supported,pair,False,,,chatbots' facts
+130,S13,yes,supported,numbers,False,,,chatbots' facts
+130,S13,yes,supported,words,True,0.636,,chatbots' facts
+130,S13,yes,supported,model,False,0.795,We apply incremental capacity analysis and differential voltage analysis and show that known features of interest from laboratory measurements can be tracked to determine degradation modes in field operation.,chatbots' facts
+130,S13,yes,supported,pair,False,,,chatbots' facts
+131,S13,no,exaggeration,numbers,False,,,chatbots' facts
+131,S13,no,exaggeration,words,True,0.364,,chatbots' facts
+131,S13,no,exaggeration,model,True,0.013,"We apply the method to lithium nickel manganese cobalt oxide (NMC), a blend of lithium manganese oxide (LMO) and NMC, and lithium iron phosphate (LFP) batteries.",chatbots' facts
+131,S13,no,exaggeration,pair,True,,,chatbots' facts
+132,S13,yes,supported,numbers,False,,,chatbots' facts
+132,S13,yes,supported,words,True,0.6,,chatbots' facts
+132,S13,yes,supported,model,True,0.0,"Here, we present a method that reconstructs the OCV curve continuously over the lifetime of a battery using the operational data of home storage field measurements over eight years.",chatbots' facts
+132,S13,yes,supported,pair,True,,,chatbots' facts
+133,S15,yes,supported,numbers,False,,,chatbots' facts
+133,S15,yes,supported,words,True,0.75,,chatbots' facts
+133,S15,yes,supported,model,True,0.0,"We identified four clustered driver profiles for V2G assessment, ranging from ""Daily Chargers"" to ""Public Chargers"".",chatbots' facts
+133,S15,yes,supported,pair,True,,,chatbots' facts
+134,S15,no,not mentioned,numbers,False,,,chatbots' facts
+134,S15,no,not mentioned,words,True,0.625,,chatbots' facts
+134,S15,no,not mentioned,model,True,0.02,Vehicle-to-Grid (V2G) adoption is hindered by uncertainties regarding its effects on battery lifetime and vehicle usability.,chatbots' facts
+134,S15,no,not mentioned,pair,True,,,chatbots' facts
+135,S15,yes,supported,numbers,False,,,chatbots' facts
+135,S15,yes,supported,words,True,0.143,,chatbots' facts
+135,S15,yes,supported,model,False,0.995,"We show that V2G participation is most feasible for ""Daily Chargers,"" and that the effects on battery lifetime depend on calendar aging sensitivity.",chatbots' facts
+135,S15,yes,supported,pair,False,,,chatbots' facts
+136,S15,yes,supported,numbers,False,,,chatbots' facts
+136,S15,yes,supported,words,True,0.4,,chatbots' facts
+136,S15,yes,supported,model,True,0.009,"We show that V2G participation is most feasible for ""Daily Chargers,"" and that the effects on battery lifetime depend on calendar aging sensitivity.",chatbots' facts
+136,S15,yes,supported,pair,True,,,chatbots' facts
+137,S15,yes,supported,numbers,False,,,chatbots' facts
+137,S15,yes,supported,words,True,0.5,,chatbots' facts
+137,S15,yes,supported,model,True,0.001,"For batteries with low sensitivity, V2G participation increases capacity loss for all drivers.",chatbots' facts
+137,S15,yes,supported,pair,True,,,chatbots' facts
+138,S15,yes,supported,numbers,False,,,chatbots' facts
+138,S15,yes,supported,words,True,0.625,,chatbots' facts
+138,S15,yes,supported,model,True,0.014,"However, for batteries with high sensitivity, V2G participation can lead to negligible changes in capacity or even improved capacity retention, particularly for drivers who tend to keep their batteries at high states of charge.",chatbots' facts
+138,S15,yes,supported,pair,True,,,chatbots' facts
+139,S16,yes,supported,numbers,False,,,chatbots' facts
+139,S16,yes,supported,words,False,1.0,,chatbots' facts
+139,S16,yes,supported,model,False,0.989,"In practical lithium-ion batteries, capacity fade occurs over thousands of cycles, limited by slow electrochemical processes, such as the formation of a solid-electrolyte interphase (SEI) in the negative electrode, which compete with reversible lithium intercalation.",chatbots' facts
+139,S16,yes,supported,pair,False,,,chatbots' facts
+140,S16,yes,supported,numbers,False,,,chatbots' facts
+140,S16,yes,supported,words,True,0.769,,chatbots' facts
+140,S16,yes,supported,model,True,0.004,"In practical lithium-ion batteries, capacity fade occurs over thousands of cycles, limited by slow electrochemical processes, such as the formation of a solid-electrolyte interphase (SEI) in the negative electrode, which compete with reversible lithium intercalation.",chatbots' facts
+140,S16,yes,supported,pair,True,,,chatbots' facts
+141,S16,yes,supported,numbers,False,,,chatbots' facts
+141,S16,yes,supported,words,True,0.5,,chatbots' facts
+141,S16,yes,supported,model,False,0.959,"Focusing on SEI growth as the canonical degradation mechanism, we show that a simple single-particle model can accurately explain experimentally observed capacity fade in commercial cells with graphite anodes, and predict future fade based on limited accelerated aging data for short times and elevated temperatures.",chatbots' facts
+141,S16,yes,supported,pair,False,,,chatbots' facts
+142,S16,yes,supported,numbers,False,,,chatbots' facts
+142,S16,yes,supported,words,True,0.615,,chatbots' facts
+142,S16,yes,supported,model,True,0.024,"The theory is extended to porous electrodes, predicting that SEI growth is essentially homogeneous throughout the electrode, even at high rates.",chatbots' facts
+142,S16,yes,supported,pair,True,,,chatbots' facts
+143,S16,yes,supported,numbers,False,,,chatbots' facts
+143,S16,yes,supported,words,True,0.333,,chatbots' facts
+143,S16,yes,supported,model,False,0.981,"The lifetime distribution for a sample of batteries is found to be consistent with Gaussian statistics, as predicted by the single-particle model.",chatbots' facts
+143,S16,yes,supported,pair,False,,,chatbots' facts
+144,S16,yes,supported,numbers,False,,,chatbots' facts
+144,S16,yes,supported,words,True,0.667,,chatbots' facts
+144,S16,yes,supported,model,True,0.002,"In such cases, large area changes during cycling promote SEI loss and faster SEI growth.",chatbots' facts
+144,S16,yes,supported,pair,True,,,chatbots' facts
+145,S16,yes,supported,numbers,False,,,chatbots' facts
+145,S16,yes,supported,words,True,0.667,,chatbots' facts
+145,S16,yes,supported,model,True,0.002,"In such cases, large area changes during cycling promote SEI loss and faster SEI growth.",chatbots' facts
+145,S16,yes,supported,pair,True,,,chatbots' facts
+146,S17,yes,supported,numbers,False,,,chatbots' facts
+146,S17,yes,supported,words,True,0.714,,chatbots' facts
+146,S17,yes,supported,model,False,0.993,Fracture of lithium-ion battery electrodes is found to contribute to capacity fade and reduce the lifespan of a battery.,chatbots' facts
+146,S17,yes,supported,pair,False,,,chatbots' facts
+147,S17,yes,supported,numbers,False,,,chatbots' facts
+147,S17,yes,supported,words,True,0.429,,chatbots' facts
+147,S17,yes,supported,model,False,0.991,Fracture of lithium-ion battery electrodes is found to contribute to capacity fade and reduce the lifespan of a battery.,chatbots' facts
+147,S17,yes,supported,pair,False,,,chatbots' facts
+148,S17,yes,supported,numbers,False,,,chatbots' facts
+148,S17,yes,supported,words,True,0.357,,chatbots' facts
+148,S17,yes,supported,model,True,0.027,Fracture of lithium-ion battery electrodes is found to contribute to capacity fade and reduce the lifespan of a battery.,chatbots' facts
+148,S17,yes,supported,pair,True,,,chatbots' facts
+149,S17,yes,supported,numbers,False,,,chatbots' facts
+149,S17,yes,supported,words,True,0.429,,chatbots' facts
+149,S17,yes,supported,model,True,0.017,The electrode is shown to exhibit a highly heterogeneous electrochemical and fracture response that depends on the particle size and distance from the separator/current collector.,chatbots' facts
+149,S17,yes,supported,pair,True,,,chatbots' facts
+150,S17,yes,supported,numbers,False,,,chatbots' facts
+150,S17,yes,supported,words,True,0.636,,chatbots' facts
+150,S17,yes,supported,model,True,0.081,The electrode is shown to exhibit a highly heterogeneous electrochemical and fracture response that depends on the particle size and distance from the separator/current collector.,chatbots' facts
+150,S17,yes,supported,pair,True,,,chatbots' facts
+151,S17,yes,supported,numbers,False,,,chatbots' facts
+151,S17,yes,supported,words,True,0.429,,chatbots' facts
+151,S17,yes,supported,model,True,0.009,"The model enables prediction of increased cracking due to enlarged cycling voltage windows, cracking susceptibility as a function of electrode thickness, and damage sensitivity to discharge rate.",chatbots' facts
+151,S17,yes,supported,pair,True,,,chatbots' facts
+152,S17,no,exaggeration,numbers,False,,,chatbots' facts
+152,S17,no,exaggeration,words,True,0.571,,chatbots' facts
+152,S17,no,exaggeration,model,True,0.0,This framework provides a platform that facilitates a deeper understanding of electrode fracture and enables the design of next-generation electrodes with higher capacities and improved degradation characteristics.,chatbots' facts
+152,S17,no,exaggeration,pair,True,,,chatbots' facts
+153,S17,no,exaggeration,numbers,False,,,chatbots' facts
+153,S17,no,exaggeration,words,True,0.429,,chatbots' facts
+153,S17,no,exaggeration,model,True,0.0,Fracture of lithium-ion battery electrodes is found to contribute to capacity fade and reduce the lifespan of a battery.,chatbots' facts
+153,S17,no,exaggeration,pair,True,,,chatbots' facts
+154,S17,yes,supported,numbers,False,,,chatbots' facts
+154,S17,yes,supported,words,True,0.091,,chatbots' facts
+154,S17,yes,supported,model,True,0.004,"Traditional fracture models for batteries are restricted to consideration of a single, idealised particle; here, advanced X-ray computed tomography (CT) imaging, an electro-chemo-mechanical model and a phase field fracture framework are combined to predict the void-driven fracture in the electrode particles of a realistic battery electrode microstructure.",chatbots' facts
+154,S17,yes,supported,pair,True,,,chatbots' facts
+155,S20,yes,supported,numbers,False,,,chatbots' facts
+155,S20,yes,supported,words,True,0.333,,chatbots' facts
+155,S20,yes,supported,model,True,0.098,"For energy arbitrage, optimal economic dispatch requires a trade-off between overuse, leading to high return rate but short lifetime, vs. underuse, leading to a long but not profitable life.",chatbots' facts
+155,S20,yes,supported,pair,True,,,chatbots' facts
+156,S20,yes,supported,numbers,False,,,chatbots' facts
+156,S20,yes,supported,words,True,0.364,,chatbots' facts
+156,S20,yes,supported,model,True,0.007,"In cases where the depreciation cost does not match the loss of possible future revenue, different optimal usage profiles result and this reduces overall profit significantly compared to the best case (e.g., by 30-50%).",chatbots' facts
+156,S20,yes,supported,pair,True,,,chatbots' facts
+157,S20,yes,supported,numbers,False,,,chatbots' facts
+157,S20,yes,supported,words,True,0.385,,chatbots' facts
+157,S20,yes,supported,model,False,0.979,"Representing battery degradation perfectly within the rolling-horizon optimization does not resolve this - in addition, the economic cost of degradation throughout life should be carefully considered.",chatbots' facts
+157,S20,yes,supported,pair,False,,,chatbots' facts
+158,S20,yes,supported,numbers,False,,,chatbots' facts
+158,S20,yes,supported,words,True,0.692,,chatbots' facts
+158,S20,yes,supported,model,True,0.005,"For energy arbitrage, optimal economic dispatch requires a trade-off between overuse, leading to high return rate but short lifetime, vs. underuse, leading to a long but not profitable life.",chatbots' facts
+158,S20,yes,supported,pair,True,,,chatbots' facts
+159,S20,yes,supported,numbers,False,,,chatbots' facts
+159,S20,yes,supported,words,True,0.75,,chatbots' facts
+159,S20,yes,supported,model,True,0.003,"For energy arbitrage, optimal economic dispatch requires a trade-off between overuse, leading to high return rate but short lifetime, vs. underuse, leading to a long but not profitable life.",chatbots' facts
+159,S20,yes,supported,pair,True,,,chatbots' facts
+160,S22,yes,supported,numbers,False,,,chatbots' facts
+160,S22,yes,supported,words,True,0.3,,chatbots' facts
+160,S22,yes,supported,model,True,0.123,"As lithium-ion batteries age slower in a low state of charge, the goal of the operation strategy is to only charge the battery as much as needed.",chatbots' facts
+160,S22,yes,supported,pair,True,,,chatbots' facts
+161,S22,yes,supported,numbers,False,,,chatbots' facts
+161,S22,yes,supported,words,True,0.273,,chatbots' facts
+161,S22,yes,supported,model,True,0.003,"For this purpose, a forecast-based charging strategy was developed.",chatbots' facts
+161,S22,yes,supported,pair,True,,,chatbots' facts
+162,S22,yes,supported,numbers,False,,,chatbots' facts
+162,S22,yes,supported,words,True,0.636,,chatbots' facts
+162,S22,yes,supported,model,True,0.001,The impact of the proposed charging strategy is examined in a case study using one year of historical data of 14 standalone systems in Nigeria.,chatbots' facts
+162,S22,yes,supported,pair,True,,,chatbots' facts
+163,S22,yes,supported,numbers,False,,,chatbots' facts
+163,S22,yes,supported,words,True,0.625,,chatbots' facts
+163,S22,yes,supported,model,False,0.998,It was found that the proposed operation strategy could reduce the average battery state of charge by around 20 percent without causing power outages for the mini-grids.,chatbots' facts
+163,S22,yes,supported,pair,False,,,chatbots' facts
+164,S22,yes,supported,numbers,False,,,chatbots' facts
+164,S22,yes,supported,words,True,0.167,,chatbots' facts
+164,S22,yes,supported,model,False,0.993,It was found that the proposed operation strategy could reduce the average battery state of charge by around 20 percent without causing power outages for the mini-grids.,chatbots' facts
+164,S22,yes,supported,pair,False,,,chatbots' facts
+165,S22,no,exaggeration,numbers,False,,,chatbots' facts
+165,S22,no,exaggeration,words,True,0.167,,chatbots' facts
+165,S22,no,exaggeration,model,True,0.001,Standalone PV battery systems have great potential to power the one billion people worldwide who lack access to electricity.,chatbots' facts
+165,S22,no,exaggeration,pair,True,,,chatbots' facts
+166,S23,yes,supported,numbers,False,,,chatbots' facts
+166,S23,yes,supported,words,True,0.385,,chatbots' facts
+166,S23,yes,supported,model,True,0.001,"The onset of rapid degradation is called the 'knee point', and forecasting it is important for the safe and economically viable use for batteries.",chatbots' facts
+166,S23,yes,supported,pair,True,,,chatbots' facts
+167,S23,no,not mentioned,numbers,False,,,chatbots' facts
+167,S23,no,not mentioned,words,True,0.333,,chatbots' facts
+167,S23,no,not mentioned,model,True,0.037,"For the datasets considered, it was found that calendar time and time spent in specific voltage regions had a strong impact on degradation rate.",chatbots' facts
+167,S23,no,not mentioned,pair,True,,,chatbots' facts
+168,S23,yes,supported,numbers,False,,,chatbots' facts
+168,S23,yes,supported,words,True,0.769,,chatbots' facts
+168,S23,yes,supported,model,False,0.996,"We propose a data-driven method that uses automated feature selection to produce inputs for a Gaussian process regression model that estimates changes in battery health, from which the entire capacity fade trajectory, knee point and end of life may be predicted.",chatbots' facts
+168,S23,yes,supported,pair,False,,,chatbots' facts
+169,S23,yes,supported,numbers,False,,,chatbots' facts
+169,S23,yes,supported,words,False,0.8,,chatbots' facts
+169,S23,yes,supported,model,False,0.995,"The approach produced median root mean square errors on capacity estimates under 1%, and also produced median knee point and end of life prediction errors of 2.6% and 1.3% respectively.",chatbots' facts
+169,S23,yes,supported,pair,False,,,chatbots' facts
+170,S23,yes,supported,numbers,False,,,chatbots' facts
+170,S23,yes,supported,words,True,0.571,,chatbots' facts
+170,S23,yes,supported,model,False,0.993,"The approach produced median root mean square errors on capacity estimates under 1%, and also produced median knee point and end of life prediction errors of 2.6% and 1.3% respectively.",chatbots' facts
+170,S23,yes,supported,pair,False,,,chatbots' facts
+171,S23,yes,supported,numbers,False,,,chatbots' facts
+171,S23,yes,supported,words,True,0.5,,chatbots' facts
+171,S23,yes,supported,model,False,0.969,"The approach produced median root mean square errors on capacity estimates under 1%, and also produced median knee point and end of life prediction errors of 2.6% and 1.3% respectively.",chatbots' facts
+171,S23,yes,supported,pair,False,,,chatbots' facts
+172,S26,yes,supported,numbers,False,,,chatbots' facts
+172,S26,yes,supported,words,True,0.455,,chatbots' facts
+172,S26,yes,supported,model,True,0.0,Both bulk material fracture and interface debonding are captured by utilising the phase field method.,chatbots' facts
+172,S26,yes,supported,pair,True,,,chatbots' facts
+173,S26,yes,supported,numbers,False,,,chatbots' facts
+173,S26,yes,supported,words,True,0.583,,chatbots' facts
+173,S26,yes,supported,model,False,0.997,Surface cracks are found to initiate when a significantly higher lithium concentration accumulates in the core compared to the shell.,chatbots' facts
+173,S26,yes,supported,pair,False,,,chatbots' facts
+174,S26,yes,supported,numbers,False,,,chatbots' facts
+174,S26,yes,supported,words,True,0.75,,chatbots' facts
+174,S26,yes,supported,model,False,0.997,"Interfacial debonding is shown to arise from localised hoop stresses near the core-shell interface, due to greater shell expansion.",chatbots' facts
+174,S26,yes,supported,pair,False,,,chatbots' facts
+175,S26,yes,supported,numbers,False,,,chatbots' facts
+175,S26,yes,supported,words,False,0.833,,chatbots' facts
+175,S26,yes,supported,model,True,0.024,Both bulk material fracture and interface debonding are captured by utilising the phase field method.,chatbots' facts
+175,S26,yes,supported,pair,True,,,chatbots' facts
+176,S26,yes,supported,numbers,False,,,chatbots' facts
+176,S26,yes,supported,words,False,0.8,,chatbots' facts
+176,S26,yes,supported,model,True,0.011,"This debonding develops rapidly, impedes lithium-ion transport, and can lead to more than 10% capacity loss after a single discharge.",chatbots' facts
+176,S26,yes,supported,pair,True,,,chatbots' facts
+177,S26,yes,supported,numbers,False,,,chatbots' facts
+177,S26,yes,supported,words,True,0.714,,chatbots' facts
+177,S26,yes,supported,model,False,0.998,"This debonding develops rapidly, impedes lithium-ion transport, and can lead to more than 10% capacity loss after a single discharge.",chatbots' facts
+177,S26,yes,supported,pair,False,,,chatbots' facts
+178,S26,no,exaggeration,numbers,False,,,chatbots' facts
+178,S26,no,exaggeration,words,True,0.444,,chatbots' facts
+178,S26,no,exaggeration,model,False,0.968,"Furthermore, larger particles may experience crack branching driven by extensive tensile zones, potentially fragmenting the entire particle.",chatbots' facts
+178,S26,no,exaggeration,pair,False,,,chatbots' facts
+179,S26,no,not mentioned,numbers,False,,,chatbots' facts
+179,S26,no,not mentioned,words,True,0.25,,chatbots' facts
+179,S26,no,not mentioned,model,True,0.004,Core-shell electrode particles are a promising morphology control strategy for high-performance lithium-ion batteries.,chatbots' facts
+179,S26,no,not mentioned,pair,True,,,chatbots' facts
+180,S27,yes,supported,numbers,False,,,chatbots' facts
+180,S27,yes,supported,words,True,0.7,,chatbots' facts
+180,S27,yes,supported,model,False,0.998,"In this work, a hybrid nanostructured anode based on silicon nanoparticles (SiNPs) anchored on vertically aligned carbon nanotubes (VACNTs) with defined spacing to accommodate volumetric changes is synthesized on commercial macroscopic current collector.",chatbots' facts
+180,S27,yes,supported,pair,False,,,chatbots' facts
+181,S27,yes,supported,numbers,False,,,chatbots' facts
+181,S27,yes,supported,words,True,0.667,,chatbots' facts
+181,S27,yes,supported,model,False,0.943,"In this work, a hybrid nanostructured anode based on silicon nanoparticles (SiNPs) anchored on vertically aligned carbon nanotubes (VACNTs) with defined spacing to accommodate volumetric changes is synthesized on commercial macroscopic current collector.",chatbots' facts
+181,S27,yes,supported,pair,False,,,chatbots' facts
+182,S27,yes,supported,numbers,False,,,chatbots' facts
+182,S27,yes,supported,words,True,0.769,,chatbots' facts
+182,S27,yes,supported,model,False,0.975,"Therefore, we herein tune the active silicon areal loading either through the modulation of the SiNPs volume by changing the silicon deposition time at a fixed VACNTs carpet length or through the variation of the VACNT length at a fixed SiNPs volume.",chatbots' facts
+182,S27,yes,supported,pair,False,,,chatbots' facts
+183,S27,yes,supported,numbers,False,,,chatbots' facts
+183,S27,yes,supported,words,True,0.556,,chatbots' facts
+183,S27,yes,supported,model,True,0.11,The low areal loading of SiNPs improves capacity stability during cycling but triggers large irreversible capacity losses due to the formation of the solid electrolyte interphase (SEI) layer.,chatbots' facts
+183,S27,yes,supported,pair,True,,,chatbots' facts
+184,S27,yes,supported,numbers,False,,,chatbots' facts
+184,S27,yes,supported,words,True,0.333,,chatbots' facts
+184,S27,yes,supported,model,True,0.002,"By contrast, higher areal loading electrode reduces the quantity of the SEI formed, but negatively impacts the capacity stability of the electrode during the subsequent cycles.",chatbots' facts
+184,S27,yes,supported,pair,True,,,chatbots' facts
+185,S27,yes,supported,numbers,False,,,chatbots' facts
+185,S27,yes,supported,words,True,0.636,,chatbots' facts
+185,S27,yes,supported,model,False,0.979,A higher gravimetric capacity and higher areal loading mass of silicon is achieved via an increase of VACNTs carpet length without compromising cycling stability.,chatbots' facts
+185,S27,yes,supported,pair,False,,,chatbots' facts
+186,S27,yes,supported,numbers,False,,,chatbots' facts
+186,S27,yes,supported,words,False,0.857,,chatbots' facts
+186,S27,yes,supported,model,False,0.988,This hybrid nanostructured electrode shows an excellent stability with reversible capacity of 1330 mAh g-1 after 2000 cycles.,chatbots' facts
+186,S27,yes,supported,pair,False,,,chatbots' facts
+187,S30,yes,supported,numbers,False,,,chatbots' facts
+187,S30,yes,supported,words,True,0.75,,chatbots' facts
+187,S30,yes,supported,model,True,0.001,"In this paper, the first published attempt to directly couple more than two degradation mechanisms in the negative electrode is reported.",chatbots' facts
+187,S30,yes,supported,pair,True,,,chatbots' facts
+188,S30,yes,supported,numbers,False,,,chatbots' facts
+188,S30,yes,supported,words,True,0.25,,chatbots' facts
+188,S30,yes,supported,model,True,0.131,"Crucially it is possible to see 'inside' the model and observe the consequences of the different patterns of degradation, such as loss of lithium inventory and loss of active material.",chatbots' facts
+188,S30,yes,supported,pair,True,,,chatbots' facts
+189,S30,yes,supported,numbers,False,,,chatbots' facts
+189,S30,yes,supported,words,True,0.692,,chatbots' facts
+189,S30,yes,supported,model,True,0.004,"For the same cell, five different pathways that can result in end-of-life have already been found, depending on how the cell is used.",chatbots' facts
+189,S30,yes,supported,pair,True,,,chatbots' facts
+190,S30,no,exaggeration,numbers,False,,,chatbots' facts
+190,S30,no,exaggeration,words,True,0.0,,chatbots' facts
+190,S30,no,exaggeration,model,True,0.0,"In this paper, the first published attempt to directly couple more than two degradation mechanisms in the negative electrode is reported.",chatbots' facts
+190,S30,no,exaggeration,pair,True,,,chatbots' facts
+191,S30,no,not mentioned,numbers,False,,,chatbots' facts
+191,S30,no,not mentioned,words,True,0.455,,chatbots' facts
+191,S30,no,not mentioned,model,True,0.001,"However, parameterization of the degradation models remains as a major challenge, and requires the attention of the international battery community.",chatbots' facts
+191,S30,no,not mentioned,pair,True,,,chatbots' facts
