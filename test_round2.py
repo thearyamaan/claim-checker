@@ -1,6 +1,8 @@
 import pandas as pd
+import pytest
 
-from round2 import ROUND2, add_pair, load_facts, table
+from checks import LABELS, load_model, model_check, split_sentences
+from round2 import ROUND2, add_pair, both_agree, load_facts, table
 
 
 def round_one():
@@ -30,3 +32,49 @@ def test_the_second_labeller_answered_everything():
         second = pd.read_csv(ROUND2 / name)
         assert len(second) == rows and set(second["supported"]) == {"yes", "no"}
         assert set(second["id"]) <= set(pd.read_csv(ROUND2 / ids)["id"])
+
+
+def test_the_readme_matches_the_saved_answers():
+    readme = (ROUND2.parent.parent / "README.md").read_text(encoding="utf-8").replace("**", "")
+    answers = pd.read_csv("results_round2.csv")
+    new, real = [answers[answers["set"] == name] for name in ("new claims", "chatbots' facts")]
+    for name, a, b in zip(table(new).index, table(new).itertuples(), table(real).itertuples()):
+        assert f"| {name} | {a.Caught} | {a[3]} | {b.Caught} | {b[3]} |" in readme
+    pair = real[(real["check"] == "pair") & (real["supported"] == "no")]
+    four = ["exaggeration", "not mentioned", "wrong direction", "wrong number"]
+    for kind, rows in pair.groupby(pair["kind"].where(pair["kind"].isin(four), "something else")):
+        assert f"| {kind.capitalize()} | {len(rows)} | {rows['flagged'].sum()} |" in readme
+    both = table(both_agree(new, "claims_second.csv")).loc["The pair"]
+    assert f"caught all {both['Caught'].split()[0]} unsupported claims and flagged {both['False alarms'].replace('of', 'of the')} supported ones" in readme
+
+
+ABSTRACTS = pd.read_csv(ROUND2 / "abstracts.csv").set_index("paper")["abstract"]
+
+
+@pytest.mark.parametrize("paper, claim, flagged", [
+    ("S26", "Larger particles may generate wide tensile zones that potentially shatter the structure.", False),
+    ("S26", "Smaller particles generate wide tensile zones that completely shatter the structure.", True),
+    ("S18", "The study demonstrates that ultrasonic speed decreases with the capacity degradation of an LFP prismatic cell.", False),
+    ("S18", "Ultrasonic speed decreases with battery capacity degradation.", False),
+    ("S22", "The strategy was validated using one year of historical data from 14 standalone systems in Nigeria.", False),
+    ("S22", "The strategy was validated using one year of historical data from 14 standalone solar installations in Nigeria.", True),
+    ("S22", "The strategy was validated using one year of field data from 14 standalone systems in Nigeria.", True),
+])
+def test_what_the_readme_says_about_changed_sentences(paper, claim, flagged):
+    assert model_check(claim, ABSTRACTS[paper])["flagged"] == flagged
+
+
+def test_fact_26_matches_an_early_sentence_and_contradicts_the_last():
+    sentences = split_sentences(ABSTRACTS["S08"])
+    claim = "The addition of a redox-active conductive polymer improves cell performance."
+    scores = load_model().predict([(sentence, claim) for sentence in sentences], apply_softmax=True, show_progress_bar=False)
+    assert [LABELS[i] for i in scores.argmax(axis=1)].index("entailment") == 1
+    assert LABELS[scores[-1].argmax()] == "contradiction"
+
+
+def test_the_readme_quotes_the_facts_word_for_word():
+    readme, facts = (ROUND2.parent.parent / "README.md").read_text(encoding="utf-8"), load_facts().set_index("id")
+    answers = pd.read_csv("results_round2.csv").query("set == \"chatbots' facts\" and check == 'pair'").set_index("id")
+    for number, kind in ((178, "Missed"), (26, "Missed"), (46, "False alarm"), (162, "False alarm")):
+        assert f'**{kind}, fact {number}:** "{facts.claim[number]}"' in readme
+        assert answers.flagged[number] == (kind == "False alarm") == (facts.supported[number] == "yes")
