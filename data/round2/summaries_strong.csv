@@ -1,0 +1,76 @@
+paper,model,summary
+S06,gemini-3.8-flash,"Researchers simulated 1,320 fleets of 100 lithium iron phosphate batteries until reaching 80% capacity or 25 years of service.
+They jointly varied ten aging and operational parameters to rank which factors most heavily impact battery lifetime and revenue.
+Notably, cells exhibiting identical calendar loss after one year still diverged in lifetime by several years.
+Varied discharge durations and system-level degradation rates strongly altered early failure rates and profitability under dynamic pricing conditions.
+You should calibrate experiments around your specific operating rules because parameter rankings change significantly depending on the target metric."
+S07,gemini-3.8-flash,"Test 21700-format cells containing NCM cathodes and graphite/SiOx anodes under continuous cyclic aging conditions.
+Track spatial and phase degradation by combining operando neutron diffraction, depth profiling, and X-ray computed tomography.
+Repeated cycling drives irreversible lithium inventory loss, suppressing fully lithiated LiC6 phase formation and reducing cathode volume changes.
+Active anode material degrades simultaneously as consumed cathode lithium becomes trapped inside growing anode interphase layers.
+Tomography confirms that cell capacity fade originates from these microscopic electrode-level mechanisms rather than macroscopic deformation."
+S10,gemini-3.8-flash,"When testing nickel-rich cells, anticipate accelerated structural degradation under high-voltage and high-temperature cycling conditions.
+You can simulate these degradation mechanisms using a newly released open-source pseudo-two-dimensional (P2D) model implemented in PyBaMM.
+Positive electrode active material loss directly controls usable discharge capacity fade, whereas trapped cyclable lithium merely shifts the negative electrode's operating stoichiometry.
+Growing resistance across the degraded shell layer will further restrict cell capacity as you increase discharge current rates.
+Tracking state-of-charge curves rather than standard capacity-fade plots during cycling will yield multidimensional diagnostic data on underlying failure modes."
+S11,gemini-3.8-flash,"Relying solely on capacity and power fade measurements cannot distinguish between different internal aging pathways.
+New experiments must explicitly track degradation modes, including lithium inventory loss, dual-electrode active material loss, and electrode slippage.
+In this study, researchers compared three modeling frameworks and coupled five distinct degradation mechanisms together.
+Only the five-mechanism model accurately captured the internal degradation modes across all evaluated temperatures.
+You should design your testing protocol to record these detailed degradation modes under varying thermal conditions for reliable model validation."
+S12,gemini-3.8-flash,"Relying solely on capacity retention and coulombic efficiency can severely underestimate parasitic side reactions in full cells.
+Restricted voltage windows create lithium reservoirs within the electrodes that temporarily offset losses from solid electrolyte interphase growth.
+At equivalent degradation rates, LiFePO4 cells will display faster capacity loss than NMC cells due to their differing voltage profiles.
+Experimental conditions such as depth of discharge strongly alter reservoir accessibility and distort perceived degradation rates.
+Researchers should implement diagnostics beyond simple discharge capacity to accurately evaluate cell aging."
+S13,gemini-3.8-flash,"Researchers reconstructed quasi-open circuit voltage curves using eight years of field data from home storage systems.
+You can capture reliable quasi-OCV data during low-dynamic periods like steady overnight discharging rather than relying strictly on laboratory interruptions.
+Tracking degradation markers works effectively by applying incremental capacity and differential voltage analyses to these operational periods.
+This tracking method is proven across three cell chemistries: NMC, LFP, and blended LMO-NMC.
+The primary aging mechanism identified over the eight-year evaluation was the loss of lithium inventory."
+S15,gemini-3.8-flash,"Researchers identified four driver usage profiles from California data to model vehicle-to-grid stress.
+You should focus baseline cycling protocols on the daily charging profile because it offers the highest operational feasibility.
+Degradation rates heavily depend on your chosen cell chemistry's specific sensitivity to calendar aging.
+Cells with low calendar aging sensitivity consistently experience accelerated capacity loss during bidirectional discharge.
+Cells with high calendar aging sensitivity exhibit minimal loss or improved retention when grid cycling lowers high resting states of charge."
+S16,gemini-3.8-flash,"Capacity degradation in commercial lithium-ion cells occurs over thousands of cycles due to continuous solid-electrolyte interphase growth on the anode.
+You can forecast this long-term decay in graphite cells using brief accelerated aging data collected at elevated temperatures.
+Degradation layer growth remains mostly uniform across the porous electrode, even when testing under high charging rates.
+Expect cell lifetimes within your test batch to follow a predictable Gaussian statistical distribution.
+When testing nanostructured silicon instead of graphite, account for much faster degradation caused by massive electrode volume expansion."
+S17,gemini-3.8-flash,"Electrode particle fracture drives battery capacity loss and shortens overall cycle life.
+Unlike traditional one-particle approximations, realistic multi-particle microstructures experience uneven mechanical damage throughout the electrode layer.
+Cracking severity strongly depends on individual particle sizes and their relative distance from either the separator or current collector.
+Testing under wider voltage ranges, higher discharge rates, or across greater electrode thicknesses will notably accelerate particle damage.
+Controlling these operational parameters and spatial configurations is essential for optimizing electrode durability in your cell designs."
+S20,gemini-3.8-flash,"Optimizing battery cycling protocols requires balancing rapid cell degradation for quick revenue against preserving lifetime capacity.
+Miscalculating degradation costs in short-term control algorithms can reduce total project profits by 30% to 50%.
+Even accurate degradation modeling fails unless the trade-off between cell overuse and underuse is economically accounted for.
+A moving average filter provides a simple way to estimate degradation costs in rolling-horizon control setups.
+This approach successfully captures peak arbitrage profits under the condition of dependable future price forecasts."
+S22,gemini-3.8-flash,"Lithium-ion cells experience reduced degradation when maintained at lower states of charge.
+To leverage this, researchers designed a predictive charging protocol that only adds energy based on anticipated demand.
+The strategy was validated using one year of field data from 14 standalone solar installations in Nigeria.
+Implementing this control reduced the average battery state of charge by roughly 20 percent.
+Crucially, this operational adjustment caused no power interruptions, providing a proven framework to prolong experimental cell lifespans."
+S23,gemini-3.8-flash,"Harsh operational conditions trigger an abrupt acceleration in lithium-ion cell degradation known as the knee point.
+When setting up your trials, closely record calendar aging and the duration spent in critical voltage ranges.
+An automated feature selection model paired with Gaussian process regression can forecast the entire capacity loss trajectory.
+This data-driven model predicts capacity changes with median root mean square errors below 1%.
+It also anticipates the critical knee point and final end of life with low median errors of 2.6% and 1.3%, respectively."
+S26,gemini-3.8-flash,"When evaluating NMC811@NMC532 core-shell cathodes, expect severe mechanical damage to initiate within the very first cycle.
+Surface cracks will appear whenever lithium accumulates much more heavily in the core than in the outer shell.
+Greater shell expansion generates localized interface hoop stresses that rapidly detach the shell from the core.
+This interfacial debonding restricts lithium transport, causing over 10% capacity loss after just a single discharge.
+Minimize particle diameters during synthesis, as larger sizes generate wide tensile zones that completely shatter the structure."
+S27,gemini-3.8-flash,"The anode is fabricated by anchoring silicon nanoparticles onto vertically aligned carbon nanotubes grown on commercial current collectors.
+Active mass loading was systematically modulated by varying either the silicon deposition time or the carbon nanotube carpet length.
+Thinner silicon layers suffered from high solid electrolyte interphase losses, while thicker coatings degraded cycle stability.
+Increasing the nanotube carpet length resolved this trade-off by boosting silicon loading without compromising cycling endurance.
+The optimized nanostructured electrode achieved a reversible capacity of 1330 mAh g⁻¹ after 2000 cycles."
+S30,gemini-3.8-flash,"A new PyBaMM simulation couples four distinct degradation mechanisms inside a single negative electrode.
+The framework observes internal aging behaviors, focusing on usable lithium depletion and active material reduction.
+Depending on specific operating conditions, a single cell can reach end-of-life through five distinct degradation pathways.
+These findings show that varying your test cycling protocols will fundamentally alter the dominant failure mode.
+Accurate model parameterization remains a critical challenge that requires targeted experimental data collection."

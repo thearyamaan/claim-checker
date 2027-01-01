@@ -1,0 +1,192 @@
+id,paper,model,sentence,fact
+1,S02,Qwen/Qwen2.5-1.5B-Instruct,1,Laboratory battery tests provide empirical data for performance and degradation studies.
+2,S02,Qwen/Qwen2.5-1.5B-Instruct,1,The patterns of laboratory battery tests don't match real-world usage.
+3,S02,Qwen/Qwen2.5-1.5B-Instruct,2,The study compares six sources of data.
+4,S02,Qwen/Qwen2.5-1.5B-Instruct,2,"The data sources include controlled cycling, drive-cycle testing, dynamic cycling, NMC811 ageing, real electric-vehicle charging traces and fleet-scale SOH data."
+5,S02,Qwen/Qwen2.5-1.5B-Instruct,3,"The analysis uses usage frequency, intensity, C-rate and a duty-structure index (DSI) to quantify the gap between laboratory and field conditions."
+6,S02,Qwen/Qwen2.5-1.5B-Instruct,4,The representative DSI ranges from 0.630 for field traces to 2.936 for Oxford.
+7,S02,Qwen/Qwen2.5-1.5B-Instruct,4,"Usage C-rates range from 0.14-0.40 for Imperial, NASA, Stanford and Hyundai to 2.00 for Oxford."
+8,S02,Qwen/Qwen2.5-1.5B-Instruct,5,Long-term ageing differs significantly.
+9,S02,Qwen/Qwen2.5-1.5B-Instruct,5,"The 80% retention region occurs near 351 NASA cycles, 6292 Oxford checkpoints and 1019 Stanford cycles."
+10,S02,Qwen/Qwen2.5-1.5B-Instruct,7,Field operation shows a median use intensity of 137.2 km/day.
+11,S02,Qwen/Qwen2.5-1.5B-Instruct,7,"In field operation, 56.9% of charges end at or above 95% SOC."
+12,S03,Qwen/Qwen2.5-1.5B-Instruct,1,"A battery aging model is needed that is accurate, physically sound and economical for long-term use."
+13,S03,Qwen/Qwen2.5-1.5B-Instruct,3,A single-particle model with electrolyte (SPMe) is calibrated on yearly battery aging data.
+14,S03,Qwen/Qwen2.5-1.5B-Instruct,4,The model is distilled into a four-parameter SOH equation using PIML-SR.
+15,S03,Qwen/Qwen2.5-1.5B-Instruct,5,The frozen equation passes four physics gates.
+16,S03,Qwen/Qwen2.5-1.5B-Instruct,5,The frozen equation performs well in a real-world application.
+17,S05,Qwen/Qwen2.5-1.5B-Instruct,1,Lithium plating during fast charging is a significant degradation mechanism.
+18,S05,Qwen/Qwen2.5-1.5B-Instruct,1,Lithium plating during fast charging accelerates capacity loss.
+19,S05,Qwen/Qwen2.5-1.5B-Instruct,1,Lithium plating during fast charging can lead to catastrophic safety issues.
+20,S05,Qwen/Qwen2.5-1.5B-Instruct,2,Recent studies have identified a secondary peak or shoulder above 4.0 V in incremental-capacity analysis.
+21,S05,Qwen/Qwen2.5-1.5B-Instruct,2,The secondary peak or shoulder often appears distinct from the main intercalation peak.
+22,S05,Qwen/Qwen2.5-1.5B-Instruct,4,A Gaussian Process (GP) framework is proposed to directly model the charge-voltage relationship Q(V) as a stochastic process with calibrated uncertainty.
+23,S05,Qwen/Qwen2.5-1.5B-Instruct,5,The GP framework provides robust detection of lithium plating without ad hoc smoothing.
+24,S05,Qwen/Qwen2.5-1.5B-Instruct,5,"The GP framework offers noise-aware inference, closed-form derivatives with credible intervals, and scalability for online variants."
+25,S08,Qwen/Qwen2.5-1.5B-Instruct,1,Polyimide binders with a reversible capacity of 320 mAh/g are used in Li-ion batteries.
+26,S08,Qwen/Qwen2.5-1.5B-Instruct,2,The addition of a redox-active conductive polymer improves cell performance.
+27,S08,Qwen/Qwen2.5-1.5B-Instruct,2,The addition of a redox-active conductive polymer leads to increased calendar aging.
+28,S08,Qwen/Qwen2.5-1.5B-Instruct,2,The addition of a redox-active conductive polymer leads to degradation upon cycling.
+29,S08,Qwen/Qwen2.5-1.5B-Instruct,3,The polymer's redox behavior deteriorates.
+30,S08,Qwen/Qwen2.5-1.5B-Instruct,3,"As its redox behavior deteriorates, the polymer releases extra Li+."
+31,S08,Qwen/Qwen2.5-1.5B-Instruct,3,The release of extra Li+ gives false performance.
+32,S08,Qwen/Qwen2.5-1.5B-Instruct,4,Redox-active conductive binders can sometimes be detrimental to cell performance.
+33,S08,Qwen/Qwen2.5-1.5B-Instruct,5,Experimental validation under realistic conditions is crucial.
+34,S09,Qwen/Qwen2.5-1.5B-Instruct,1,The paper evaluates the benefits and drawbacks of providing load-shifting V2G services for aging EV batteries.
+35,S09,Qwen/Qwen2.5-1.5B-Instruct,2,The study uses a physics-based digital-twin to simulate battery degradation patterns.
+36,S09,Qwen/Qwen2.5-1.5B-Instruct,3,"A new metric, throughput gained versus days lost (TvD), is introduced to assess the trade-off between V2G benefits and battery degradation."
+37,S09,Qwen/Qwen2.5-1.5B-Instruct,4,The research shows that calendar aging is the primary cause of battery degradation in aging batteries.
+38,S09,Qwen/Qwen2.5-1.5B-Instruct,5,The TvD metric is found to be strongly related to the ratio of calendar aging-induced LLI to total LLI.
+39,S14,Qwen/Qwen2.5-1.5B-Instruct,1,A physics-based model is developed to understand and mitigate the degradation of lithium-ion batteries during cycling.
+40,S14,Qwen/Qwen2.5-1.5B-Instruct,2,The model accounts for various storage conditions and check-up frequencies.
+41,S14,Qwen/Qwen2.5-1.5B-Instruct,2,The model distinguishes between basic degradation mechanisms and silicon-specific mechanisms.
+42,S14,Qwen/Qwen2.5-1.5B-Instruct,3,The study investigates the impact of check-up frequencies on storage degradation.
+43,S14,Qwen/Qwen2.5-1.5B-Instruct,3,"The study identifies the reasons for increased degradation in batteries, including silicon in the anode."
+44,S14,Qwen/Qwen2.5-1.5B-Instruct,4,The model relates observed degradation to operating conditions.
+45,S14,Qwen/Qwen2.5-1.5B-Instruct,4,Relating degradation to operating conditions aids future optimization of battery use and design.
+46,S18,Qwen/Qwen2.5-1.5B-Instruct,1,The study demonstrates that ultrasonic speed decreases with battery capacity degradation.
+47,S18,Qwen/Qwen2.5-1.5B-Instruct,2,Numerical simulations explain the correlation between ultrasonic speed and capacity degradation through wave propagation in porous media.
+48,S18,Qwen/Qwen2.5-1.5B-Instruct,3,Binder stiffness reduction is proposed as a primary cause of the correlation between ultrasonic speed and capacity degradation.
+49,S18,Qwen/Qwen2.5-1.5B-Instruct,4,The work advances ultrasonic SoH estimation techniques.
+50,S19,Qwen/Qwen2.5-1.5B-Instruct,2,Decisions across services are coupled through shared battery system capacity.
+51,S19,Qwen/Qwen2.5-1.5B-Instruct,2,Decisions across services are constrained by system operator energy management rules.
+52,S19,Qwen/Qwen2.5-1.5B-Instruct,3,"Product-specific technical requirements govern system operation, degradation and lifetime profitability."
+53,S19,Qwen/Qwen2.5-1.5B-Instruct,4,An ageing-aware receding-horizon framework is presented for co-optimising multi-service stacking.
+54,S19,Qwen/Qwen2.5-1.5B-Instruct,5,The framework is applied to the Great Britain market with real market data.
+55,S19,Qwen/Qwen2.5-1.5B-Instruct,6,"Degradation modelling, discount rate and battery ageing jointly govern lifetime value and optimal stacking strategy."
+56,S19,Qwen/Qwen2.5-1.5B-Instruct,7,Higher-fidelity ageing modelling can provide a further revenue improvement over simpler formulations.
+57,S21,Qwen/Qwen2.5-1.5B-Instruct,1,Smart charging of EVs reduces costs.
+58,S21,Qwen/Qwen2.5-1.5B-Instruct,1,Smart charging of EVs promotes sustainable mobility.
+59,S21,Qwen/Qwen2.5-1.5B-Instruct,1,Uncoordinated charging is common.
+60,S21,Qwen/Qwen2.5-1.5B-Instruct,2,An EV battery is modeled and validated using typical on-board sensor data.
+61,S21,Qwen/Qwen2.5-1.5B-Instruct,3,Integrating the model into a smart charging use case shows temperature dependence of battery aging.
+62,S21,Qwen/Qwen2.5-1.5B-Instruct,4,Battery aging costs impact EV operating costs.
+63,S21,Qwen/Qwen2.5-1.5B-Instruct,4,Battery aging costs impact the profitability of V2G services.
+64,S21,Qwen/Qwen2.5-1.5B-Instruct,5,The study suggests precise thermal models for charging above 7 kW.
+65,S21,Qwen/Qwen2.5-1.5B-Instruct,5,The study considers battery aging in smart charging applications.
+66,S24,Qwen/Qwen2.5-1.5B-Instruct,1,Continuous electrolyte reduction on fresh Si surfaces during cycling lowers capacity.
+67,S24,Qwen/Qwen2.5-1.5B-Instruct,1,Continuous electrolyte reduction on fresh Si surfaces during cycling lowers efficiency.
+68,S24,Qwen/Qwen2.5-1.5B-Instruct,2,A method separates the main reaction (Si lithiation) from the side reaction (electrolyte reduction).
+69,S24,Qwen/Qwen2.5-1.5B-Instruct,3,Side reaction rates vary among electrolytes: EC:DEC + FEC < PC < EC:DEC.
+70,S24,Qwen/Qwen2.5-1.5B-Instruct,4,Well-cycled Si electrodes show significant coulombic losses in EC:DEC + FEC.
+71,S24,Qwen/Qwen2.5-1.5B-Instruct,5,"Side reactions impact self-discharge, capacity fade and battery management."
+72,S25,Qwen/Qwen2.5-1.5B-Instruct,1,Anode-free lithium-metal batteries offer higher energy density than graphite-based lithium-ion batteries.
+73,S25,Qwen/Qwen2.5-1.5B-Instruct,2,Dendrite growth poses safety risks.
+74,S25,Qwen/Qwen2.5-1.5B-Instruct,2,Porous current collectors mitigate dendrite growth.
+75,S25,Qwen/Qwen2.5-1.5B-Instruct,3,Temperature during VPD of alpha-brass controls surface Zn concentration.
+76,S25,Qwen/Qwen2.5-1.5B-Instruct,4,Lower Zn content (>90%) maintains high Coulombic efficiency (CE) over 100 cycles.
+77,S25,Qwen/Qwen2.5-1.5B-Instruct,5,The optimal Zn content is about 1 atomic percent.
+78,S25,Qwen/Qwen2.5-1.5B-Instruct,5,The optimal Zn content prevents capacity fading and uniform lithium plating.
+79,S28,Qwen/Qwen2.5-1.5B-Instruct,1,The study introduces an end-to-end framework for motion-aware battery health assessment in quadrotors.
+80,S28,Qwen/Qwen2.5-1.5B-Instruct,2,A wide range current sensing module captures motion-specific current profiles during real flights.
+81,S28,Qwen/Qwen2.5-1.5B-Instruct,4,Simulations resolve how different flight motions translate into degradation modes.
+82,S28,Qwen/Qwen2.5-1.5B-Instruct,5,"Even with the same average energy consumption, different flight profiles can lead to different degradation pathways."
+83,S29,Qwen/Qwen2.5-1.5B-Instruct,1,The study proposes a unified framework for battery ageing analysis.
+84,S29,Qwen/Qwen2.5-1.5B-Instruct,1,The framework uses continuous representations of voltage-capacity and capacity-cycle trajectories from heterogeneous public datasets.
+85,S29,Qwen/Qwen2.5-1.5B-Instruct,2,"Across more than 250 cells, statistically significant correlations between knee onset and end-of-life are observed."
+86,S29,Qwen/Qwen2.5-1.5B-Instruct,3,Early-life models provide increasingly stable RUL predictions as the number of observed cycles increases.
+87,S29,Qwen/Qwen2.5-1.5B-Instruct,3,Meaningful predictive performance emerges within the first 5-20 cycles.
+88,S29,Qwen/Qwen2.5-1.5B-Instruct,3,The early-life models remain robust under cross-dataset domain shift.
+89,S06,gemini-3.8-flash,1,"Researchers simulated 1,320 fleets of 100 lithium iron phosphate batteries."
+90,S06,gemini-3.8-flash,1,The simulations ran until the batteries reached 80% capacity or 25 years of service.
+91,S06,gemini-3.8-flash,2,They jointly varied ten aging and operational parameters.
+92,S06,gemini-3.8-flash,2,They ranked which factors most heavily impact battery lifetime and revenue.
+93,S06,gemini-3.8-flash,3,Cells exhibiting identical calendar loss after one year still diverged in lifetime by several years.
+94,S06,gemini-3.8-flash,4,Varied discharge durations strongly altered early failure rates and profitability under dynamic pricing conditions.
+95,S06,gemini-3.8-flash,4,System-level degradation rates strongly altered early failure rates and profitability under dynamic pricing conditions.
+96,S06,gemini-3.8-flash,5,Parameter rankings change significantly depending on the target metric.
+97,S07,gemini-3.8-flash,1,The 21700-format cells contain NCM cathodes and graphite/SiOx anodes.
+98,S07,gemini-3.8-flash,1,The cells are tested under continuous cyclic aging conditions.
+99,S07,gemini-3.8-flash,2,"Spatial and phase degradation is tracked by combining operando neutron diffraction, depth profiling and X-ray computed tomography."
+100,S07,gemini-3.8-flash,3,Repeated cycling drives irreversible lithium inventory loss.
+101,S07,gemini-3.8-flash,3,Lithium inventory loss suppresses the formation of the fully lithiated LiC6 phase.
+102,S07,gemini-3.8-flash,3,Lithium inventory loss reduces cathode volume changes.
+103,S07,gemini-3.8-flash,4,Active anode material degrades simultaneously.
+104,S07,gemini-3.8-flash,4,Consumed cathode lithium becomes trapped inside growing anode interphase layers.
+105,S07,gemini-3.8-flash,5,Tomography confirms that cell capacity fade originates from microscopic electrode-level mechanisms rather than macroscopic deformation.
+106,S10,gemini-3.8-flash,1,Nickel-rich cells show accelerated structural degradation under high-voltage and high-temperature cycling conditions.
+107,S10,gemini-3.8-flash,2,The degradation mechanisms can be simulated using a newly released open-source pseudo-two-dimensional (P2D) model implemented in PyBaMM.
+108,S10,gemini-3.8-flash,3,Positive electrode active material loss directly controls usable discharge capacity fade.
+109,S10,gemini-3.8-flash,3,Trapped cyclable lithium merely shifts the negative electrode's operating stoichiometry.
+110,S10,gemini-3.8-flash,4,Growing resistance across the degraded shell layer further restricts cell capacity as discharge current rates increase.
+111,S10,gemini-3.8-flash,5,Tracking state-of-charge curves rather than standard capacity-fade plots during cycling yields multidimensional diagnostic data on underlying failure modes.
+112,S11,gemini-3.8-flash,1,Capacity and power fade measurements alone cannot distinguish between different internal aging pathways.
+113,S11,gemini-3.8-flash,2,New experiments must explicitly track degradation modes.
+114,S11,gemini-3.8-flash,2,"The degradation modes include lithium inventory loss, dual-electrode active material loss and electrode slippage."
+115,S11,gemini-3.8-flash,3,The researchers compared three modeling frameworks.
+116,S11,gemini-3.8-flash,3,The researchers coupled five distinct degradation mechanisms together.
+117,S11,gemini-3.8-flash,4,Only the five-mechanism model accurately captured the internal degradation modes across all evaluated temperatures.
+118,S11,gemini-3.8-flash,5,Testing protocols should record detailed degradation modes under varying thermal conditions for reliable model validation.
+119,S12,gemini-3.8-flash,1,Relying solely on capacity retention and coulombic efficiency can severely underestimate parasitic side reactions in full cells.
+120,S12,gemini-3.8-flash,2,Restricted voltage windows create lithium reservoirs within the electrodes.
+121,S12,gemini-3.8-flash,2,The lithium reservoirs temporarily offset losses from solid electrolyte interphase growth.
+122,S12,gemini-3.8-flash,3,"At equivalent degradation rates, LiFePO4 cells display faster capacity loss than NMC cells."
+123,S12,gemini-3.8-flash,3,LiFePO4 cells and NMC cells lose capacity at different speeds because of their differing voltage profiles.
+124,S12,gemini-3.8-flash,4,Depth of discharge strongly alters reservoir accessibility.
+125,S12,gemini-3.8-flash,4,Depth of discharge distorts perceived degradation rates.
+126,S12,gemini-3.8-flash,5,Researchers should implement diagnostics beyond simple discharge capacity to accurately evaluate cell aging.
+127,S13,gemini-3.8-flash,1,Researchers reconstructed quasi-open circuit voltage curves.
+128,S13,gemini-3.8-flash,1,The field data cover eight years of home storage systems.
+129,S13,gemini-3.8-flash,2,Reliable quasi-OCV data can be captured during low-dynamic periods like steady overnight discharging.
+130,S13,gemini-3.8-flash,3,Incremental capacity and differential voltage analyses can be applied to these operational periods to track degradation markers.
+131,S13,gemini-3.8-flash,4,"The tracking method is proven across three cell chemistries: NMC, LFP and blended LMO-NMC."
+132,S13,gemini-3.8-flash,5,The primary aging mechanism identified over the eight-year evaluation was the loss of lithium inventory.
+133,S15,gemini-3.8-flash,1,Researchers identified four driver usage profiles from California data.
+134,S15,gemini-3.8-flash,1,The driver usage profiles were used to model vehicle-to-grid stress.
+135,S15,gemini-3.8-flash,2,The daily charging profile offers the highest operational feasibility.
+136,S15,gemini-3.8-flash,3,Degradation rates heavily depend on the cell chemistry's specific sensitivity to calendar aging.
+137,S15,gemini-3.8-flash,4,Cells with low calendar aging sensitivity consistently experience accelerated capacity loss during bidirectional discharge.
+138,S15,gemini-3.8-flash,5,Cells with high calendar aging sensitivity exhibit minimal loss or improved retention when grid cycling lowers high resting states of charge.
+139,S16,gemini-3.8-flash,1,Capacity degradation in commercial lithium-ion cells occurs over thousands of cycles.
+140,S16,gemini-3.8-flash,1,Capacity degradation in commercial lithium-ion cells is due to continuous solid-electrolyte interphase growth on the anode.
+141,S16,gemini-3.8-flash,2,Long-term decay in graphite cells can be forecast using brief accelerated aging data collected at elevated temperatures.
+142,S16,gemini-3.8-flash,3,"Degradation layer growth remains mostly uniform across the porous electrode, even under high charging rates."
+143,S16,gemini-3.8-flash,4,Cell lifetimes follow a Gaussian statistical distribution.
+144,S16,gemini-3.8-flash,5,Nanostructured silicon degrades much faster than graphite.
+145,S16,gemini-3.8-flash,5,The faster degradation of nanostructured silicon is caused by massive electrode volume expansion.
+146,S17,gemini-3.8-flash,1,Electrode particle fracture drives battery capacity loss.
+147,S17,gemini-3.8-flash,1,Electrode particle fracture shortens overall cycle life.
+148,S17,gemini-3.8-flash,2,"Unlike one-particle approximations, realistic multi-particle microstructures experience uneven mechanical damage throughout the electrode layer."
+149,S17,gemini-3.8-flash,3,Cracking severity strongly depends on individual particle sizes.
+150,S17,gemini-3.8-flash,3,Cracking severity strongly depends on the particles' relative distance from either the separator or current collector.
+151,S17,gemini-3.8-flash,4,Wider voltage ranges notably accelerate particle damage.
+152,S17,gemini-3.8-flash,4,Higher discharge rates notably accelerate particle damage.
+153,S17,gemini-3.8-flash,4,Greater electrode thicknesses notably accelerate particle damage.
+154,S17,gemini-3.8-flash,5,Controlling these operational parameters and spatial configurations is essential for optimizing electrode durability in cell designs.
+155,S20,gemini-3.8-flash,1,Optimizing battery cycling protocols requires balancing rapid cell degradation for quick revenue against preserving lifetime capacity.
+156,S20,gemini-3.8-flash,2,Miscalculating degradation costs in short-term control algorithms can reduce total project profits by 30% to 50%.
+157,S20,gemini-3.8-flash,3,Even accurate degradation modeling fails unless the trade-off between cell overuse and underuse is economically accounted for.
+158,S20,gemini-3.8-flash,4,A moving average filter provides a simple way to estimate degradation costs in rolling-horizon control setups.
+159,S20,gemini-3.8-flash,5,The moving average approach successfully captures peak arbitrage profits when future price forecasts are dependable.
+160,S22,gemini-3.8-flash,1,Lithium-ion cells experience reduced degradation when maintained at lower states of charge.
+161,S22,gemini-3.8-flash,2,Researchers designed a predictive charging protocol that only adds energy based on anticipated demand.
+162,S22,gemini-3.8-flash,3,The strategy was validated using one year of field data from 14 standalone solar installations in Nigeria.
+163,S22,gemini-3.8-flash,4,The control reduced the average battery state of charge by roughly 20 percent.
+164,S22,gemini-3.8-flash,5,The operational adjustment caused no power interruptions.
+165,S22,gemini-3.8-flash,5,The strategy is a proven framework to prolong cell lifespans.
+166,S23,gemini-3.8-flash,1,Harsh operational conditions trigger an abrupt acceleration in lithium-ion cell degradation known as the knee point.
+167,S23,gemini-3.8-flash,2,Calendar aging and the duration spent in critical voltage ranges should be recorded closely.
+168,S23,gemini-3.8-flash,3,An automated feature selection model paired with Gaussian process regression can forecast the entire capacity loss trajectory.
+169,S23,gemini-3.8-flash,4,The model predicts capacity changes with median root mean square errors below 1%.
+170,S23,gemini-3.8-flash,5,The model anticipates the knee point with a low median error of 2.6%.
+171,S23,gemini-3.8-flash,5,The model anticipates the final end of life with a low median error of 1.3%.
+172,S26,gemini-3.8-flash,1,"In NMC811@NMC532 core-shell cathodes, severe mechanical damage initiates within the very first cycle."
+173,S26,gemini-3.8-flash,2,Surface cracks appear whenever lithium accumulates much more heavily in the core than in the outer shell.
+174,S26,gemini-3.8-flash,3,Greater shell expansion generates localized interface hoop stresses.
+175,S26,gemini-3.8-flash,3,The hoop stresses rapidly detach the shell from the core.
+176,S26,gemini-3.8-flash,4,The interfacial debonding restricts lithium transport.
+177,S26,gemini-3.8-flash,4,The debonding causes over 10% capacity loss after just a single discharge.
+178,S26,gemini-3.8-flash,5,Larger particles generate wide tensile zones that completely shatter the structure.
+179,S26,gemini-3.8-flash,5,Particle diameters should be minimized during synthesis.
+180,S27,gemini-3.8-flash,1,The anode is fabricated by anchoring silicon nanoparticles onto vertically aligned carbon nanotubes.
+181,S27,gemini-3.8-flash,1,The carbon nanotubes are grown on commercial current collectors.
+182,S27,gemini-3.8-flash,2,Active mass loading was modulated by varying either the silicon deposition time or the carbon nanotube carpet length.
+183,S27,gemini-3.8-flash,3,Thinner silicon layers suffered from high solid electrolyte interphase losses.
+184,S27,gemini-3.8-flash,3,Thicker silicon coatings degraded cycle stability.
+185,S27,gemini-3.8-flash,4,Increasing the nanotube carpet length boosted silicon loading without compromising cycling endurance.
+186,S27,gemini-3.8-flash,5,The optimized electrode achieved a reversible capacity of 1330 mAh g⁻¹ after 2000 cycles.
+187,S30,gemini-3.8-flash,1,A new PyBaMM simulation couples four distinct degradation mechanisms inside a single negative electrode.
+188,S30,gemini-3.8-flash,2,"The framework observes internal aging behaviors, focusing on usable lithium depletion and active material reduction."
+189,S30,gemini-3.8-flash,3,"Depending on operating conditions, a single cell can reach end-of-life through five distinct degradation pathways."
+190,S30,gemini-3.8-flash,4,Varying the test cycling protocols fundamentally alters the dominant failure mode.
+191,S30,gemini-3.8-flash,5,Accurate model parameterization remains a critical challenge that requires targeted experimental data collection.

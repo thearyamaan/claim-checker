@@ -1,0 +1,41 @@
+id,paper,claim,supported,kind,note
+1,C01,The applied current affected SEI growth more than the state-of-charge limits did.,no,wrong direction,"Turned the comparison round: the operating window has the largest impact, current almost none."
+2,C01,"In the case study, the size of the applied current had very little effect on SEI growth.",yes,supported,"""influence of the applied current is almost negligible"""
+3,C01,The cells in the study had nickel-manganese-cobalt cathodes.,no,not mentioned,Added a cathode chemistry; the abstract only says automotive cells.
+4,C01,The model was fitted using three ageing protocols and tested on the other 25.,yes,supported,"""Three protocols parametrize"" and ""remaining 25 protocols"""
+5,C02,The framework can predict the lifetime of any lithium-ion chemistry under any conditions.,no,exaggeration,The abstract models one NMC-based cell over a set grid of conditions.
+6,C02,The predicted time to reach 75% state of health ranged from 0.8 to 24 years.,no,wrong number,Changed 14 to 24; the abstract says 0.8 to 14 years.
+7,C02,The simulations covered 81 combinations of operating conditions.,yes,supported,"""under 81 combinations of temperature"""
+8,C02,"Depending on how the cell is used, capacity fade can be slowing, steady or accelerating.",yes,supported,"""sub-linear, linear, and sup-linear/accelerated capacity fade based on the usage conditions"""
+9,C03,Cells with little electrolyte formed an uneven SEI and lost capacity faster.,yes,supported,"""low EI cells show uneven SEI formation, accelerating capacity loss"""
+10,C03,Electrolyte dry-out made the cells more likely to catch fire.,no,not mentioned,Added a fire risk; the abstract says nothing about fire or safety.
+11,C03,Cells with more electrolyte degraded more than cells with less.,no,wrong direction,Turned round: high EI cells showed reduced degradation.
+12,C03,Neutron imaging let the researchers measure how much electrolyte was in the cells and where it was.,yes,supported,"""quantitatively resolve the electrolyte inventory and distribution"""
+13,C04,The authors believe copper acts like a glue that stops silicon particles becoming electrically isolated.,yes,supported,"""copper appears to act as a glue"""
+14,C04,Much thicker copper coatings significantly improve rate capability.,no,wrong direction,Turned round: rate capability decreases significantly with thicker coatings.
+15,C04,The copper coating slowed the capacity fade of the silicon electrodes.,yes,supported,"""resulting in lower capacity fade"""
+16,C04,The copper coating completely eliminates capacity fade in silicon electrodes.,no,exaggeration,The abstract only says capacity fade is lower.
+17,C05,Some recoverable capacity loss was linked to lithium being spread unevenly across the electrodes.,yes,supported,"""recoverable lost capacity is attributed to the lateral lithium non-uniformity"""
+18,C05,The cycle life model used information from the first 180 cycles.,no,wrong number,Changed 80 to 180; the abstract says the first 80 cycles.
+19,C05,The reconditioned cells were field-tested in a home energy storage system.,no,not mentioned,Added a field test; none is described.
+20,C05,The experiments used commercial high-energy lithium iron phosphate cells.,yes,supported,"""commercial high-energy type lithium iron phosphate (LFP) cells"""
+21,C06,The cells deteriorated much faster under fast loading than under normal loading.,yes,supported,"""deteriorated rapidly under fast loading conditions"""
+22,C06,LFP batteries outperform every other lithium-ion chemistry under all conditions.,no,exaggeration,The abstract only compares LFP with NCA under the tested loads.
+23,C06,The NCA cells performed more consistently than the LFP cells across loading conditions.,no,wrong direction,Turned round: LiFePO4 was more robust and consistent.
+24,C06,The study tested both NCA and LFP lithium-ion cells.,yes,supported,"""lithium nickel cobalt aluminium oxides (LiNiCoAlO2) and lithium iron phosphate"""
+25,C07,The fleet study covered vehicles from nine manufacturers.,no,wrong number,Changed five to nine; the abstract says five manufacturers.
+26,C07,A marker needing no data from the battery management system worked across all the platforms studied.,yes,supported,"""across all platforms without requiring BMS data"""
+27,C07,Some vehicles in the study did not report a state-of-health value at all.,yes,supported,"""384 vehicles do not expose SOH at all"""
+28,C07,State-of-health readings from every electric vehicle on the market are completely useless.,no,exaggeration,"The study covers five manufacturers and finds tracking poor, not useless in every vehicle."
+29,C08,The method compares a user's charging behaviour with a reference built from data on the same phone model.,yes,supported,"""compares the curve and rate of an individual user with the model reference"""
+30,C08,Frequent fast charging was the main cause of the phones' capacity loss.,no,not mentioned,Added a cause; fast charging is never mentioned.
+31,C08,Voltage and charging rate together can indicate how much a phone battery holds when full.,yes,supported,"""battery voltage and charging rate information can together characterize the FCC"""
+32,C08,35% of all devices analysed had lost some full charge capacity.,no,wrong number,Changed 55% to 35%; the abstract says 55% of all devices.
+33,C09,The protocol keeps heat in the battery during fast charging and releases it afterwards.,yes,supported,"""retaining the battery heat during XFC with the switch OFF"""
+34,C09,"The protocol allowed charging in under 15 minutes for more than 1,500 cycles.",no,wrong number,"Changed 500 to 1,500; the abstract says more than 500 cycles."
+35,C09,The researchers developed a thermal switch made with a shape memory alloy.,yes,supported,"""thermal switch based on shape memory alloy"""
+36,C09,The protocol prevents lithium plating in every kind of battery under any conditions.,no,exaggeration,The abstract reports results for commercial high-energy-density lithium-ion cells only.
+37,C10,Cycle ageing drives battery degradation more than calendar ageing does.,no,wrong direction,Turned round: calendar ageing drives degradation and cycle ageing has less impact.
+38,C10,The battery also earns money by storing surplus rooftop solar power.,no,not mentioned,Added solar storage; solar is never mentioned.
+39,C10,"The framework considers degradation, sizing and control when assessing a battery investment.",yes,supported,"""taking into account degradation, sizing and control"""
+40,C10,The best configuration's profitability depends on costs or future frequency control prices.,yes,supported,"""only profitable if costs are low enough"""

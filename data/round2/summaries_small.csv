@@ -1,0 +1,60 @@
+paper,model,summary
+S01,Qwen/Qwen2.5-1.5B-Instruct,"Understanding and predicting degradation in lithium-ion batteries is critical for their widespread deployment. The continuous growth of the solid-electrolyte interphase (SEI) remains a dominant aging pathway, yet accurately modeling its kinetics across diverse cell specifications and operating conditions remains a significant challenge. Here, we present and validate a physically grounded SEI growth model mediated by the electron diffusion mechanism. This framework intrinsically captures the state of charge (SOC) dependence of degradation through the impact of the anode potential on the electron concentration, which governs the rate of SEI growth. The presented model explicitly accounts for variations in electrolyte salt, anode material, temperature, and cycling rate. Validation against experimental aging data for LFP/graphite cells demonstrates high predictive accuracy across a broad range of cell specifications and cycling conditions, including confined SOC windows, electrolyte salts (LiFSI, LiPF6), artificial graphites (AGC, AGD), temperatures (40-70°C), and C-rates (C/20-1C). Remarkably, a single, consistent set of parameters is applied to simulate the capacity fade for all experiments without recalibration. While quantitative overestimations occur during high-SOC storage periods, the framework consistently captures the observed degradation trends. Our findings underscore that lower SOC operation mitigates degradation, establishing a physics-based model for predicting long-term lithium-ion battery aging."
+S02,Qwen/Qwen2.5-1.5B-Instruct,"1. Laboratory battery tests provide empirical data for performance and degradation studies, but their patterns don't match real-world usage.
+2. The study compares six sources of data, including controlled cycling, drive-cycle testing, dynamic cycling, NMC811 ageing, real electric-vehicle charging traces, and fleet-scale SOH data.
+3. The analysis uses usage frequency, intensity, C-rate, and a duty-structure index (DSI) to quantify the gap between laboratory and field conditions.
+4. The representative DSI ranges from 0.630 for field traces to 2.936 for Oxford, with usage C-rates from 0.14-0.40 for Imperial, NASA, Stanford, and Hyundai to 2.00 for Oxford.
+5. Long-term ageing differs significantly: the 80% retention region occurs near 351 NASA cycles, 6292 Oxford checkpoints, and 1019 Stanford cycles.
+6. In chemistry-aligned NMC/NCM evidence, Imperial retains 0.813 under standard cycling and 0.865 under drive-cycle ageing, while the field source has median SOH 0.889 with visible dispersion.
+7. Field operation shows a median use intensity of 137.2 km/day and 56.9% of charges ending at or above 95% SOC."
+S03,Qwen/Qwen2.5-1.5B-Instruct,"1. A battery aging model is needed that is accurate, physically sound, and economical for long-term use.
+2. Electrochemical models meet the first two requirements but not the third.
+3. A single-particle model with electrolyte (SPMe) is calibrated on yearly battery aging data.
+4. The model is distilled into a four-parameter SOH equation using PIML-SR.
+5. The frozen equation passes four physics gates and performs well in a real-world application."
+S04,Qwen/Qwen2.5-1.5B-Instruct,"A 20-year grid-connected microgrid is sized using a degradation-naive planning model. The installed portfolio is fixed and evaluated through sequential lifecycle validation. The reference representation combines nonlinear calendar and cycle aging, C-rate-dependent efficiencies, state-of-health-dependent performance, self-discharge, battery replacement, and full 8,760-h chronology. Battery-model hierarchies, targeted ablations, linear degradation surrogates, health-update intervals, temporal reductions, and combined simplifications are compared using lifecycle cost, replacement timing, state of health, and energy adequacy. The reference case produces replacements in years 9 and 18, a $111.25 million lifecycle net present cost, and 24.01 MWh of cumulative energy not served. Omitting calendar aging eliminates both replacements and understates lifecycle cost by 35.1%, whereas a separately calibrated linear surrogate model reproduces both replacement years and limits the cost deviation to 0.2%, although energy not served remains 31.8% below the reference. A peak-informed calibrated 12-day representation preserves replacement timing but reports zero energy not served, while replacing the preserved peak day with the maximum daily-energy-deficit day substantially overstates energy not served because representative-day closure alters the battery state surrounding the critical event. The results show that modeling fidelity is metric-dependent and should be selected according to the lifecycle outcome to be preserved."
+S05,Qwen/Qwen2.5-1.5B-Instruct,"1. Lithium plating during fast charging is a significant degradation mechanism that accelerates capacity loss and can lead to catastrophic safety issues.
+2. Recent studies have identified a secondary peak or shoulder in incremental-capacity analysis above 4.0 V, often appearing distinct from the main intercalation peak.
+3. Conventional methods for computing dQ/dV rely on finite differencing with filtering, which amplifies sensor noise and introduces bias.
+4. A Gaussian Process (GP) framework is proposed to directly model the charge-voltage relationship Q(V) as a stochastic process with calibrated uncertainty.
+5. The GP framework provides robust detection of lithium plating without ad hoc smoothing, offering noise-aware inference, closed-form derivatives with credible intervals, and scalability for online variants."
+S08,Qwen/Qwen2.5-1.5B-Instruct,"Polyimide binders with a reversible capacity of 320 mAh/g are used in Li-ion batteries. The addition of a redox-active conductive polymer improves cell performance but leads to increased calendar aging and degradation upon cycling. The polymer's redox behavior deteriorates, releasing extra Li+ and giving false performance. This suggests that redox-active conductive binders can sometimes be detrimental to cell performance. Experimental validation under realistic conditions is crucial."
+S09,Qwen/Qwen2.5-1.5B-Instruct,"1. This paper evaluates the benefits and drawbacks of providing load-shifting V2G services for aging EV batteries.
+2. The study uses a physics-based digital-twin to simulate battery degradation patterns.
+3. A new metric, throughput gained versus days lost (TvD), is introduced to assess the trade-off between V2G benefits and battery degradation.
+4. The research shows that calendar aging is the primary cause of battery degradation in aging batteries.
+5. The TvD metric is found to be strongly related to the ratio of calendar aging-induced LLI to total LLI."
+S14,Qwen/Qwen2.5-1.5B-Instruct,"The abstract discusses the development of a physics-based model to understand and mitigate the degradation of lithium-ion batteries during cycling. The model accounts for various storage conditions and check-up frequencies, distinguishing between basic degradation mechanisms and silicon-specific mechanisms. The study investigates the impact of check-up frequencies on storage degradation and identifies the reasons for increased degradation in batteries, including silicon in the anode. The model also relates observed degradation to operating conditions, aiding future optimization of battery use and design."
+S18,Qwen/Qwen2.5-1.5B-Instruct,The study demonstrates that ultrasonic speed decreases with battery capacity degradation. Numerical simulations explain this correlation through wave propagation in porous media. Binder stiffness reduction is proposed as a primary cause. This work advances ultrasonic SoH estimation techniques.
+S19,Qwen/Qwen2.5-1.5B-Instruct,"1. Grid-scale battery energy storage can generate revenue by stacking services across electricity and frequency response markets.
+2. Decisions across services are coupled through shared battery system capacity and constrained by system operator energy management rules.
+3. Product-specific technical requirements govern system operation, degradation, and lifetime profitability.
+4. An ageing-aware receding-horizon framework is presented for co-optimising multi-service stacking.
+5. The framework is applied to the Great Britain market with real market data.
+6. Degradation modelling, discount rate, and battery ageing jointly govern lifetime value and optimal stacking strategy.
+7. Higher-fidelity ageing modelling can provide a further revenue improvement over simpler formulations.
+8. Lower discount rates favour strategies that balance calendar and cycling ageing.
+9. Higher discount rates favour aggressive operation.
+10. Services responding to positive frequency deviations are consistently preferred over those responding to negative deviations.
+11. Lifetime profit is maximised by adapting the optimal service mix as the battery ages."
+S21,Qwen/Qwen2.5-1.5B-Instruct,"1. Smart charging of EVs reduces costs and promotes sustainable mobility, but uncoordinated charging is common.
+2. We model and validate an EV battery using typical on-board sensor data.
+3. Integrating the model into a smart charging use case shows temperature dependence of battery aging.
+4. Battery aging costs impact EV operating costs and profitability of V2G services.
+5. The study suggests precise thermal models for charging above 7 kW and considers battery aging in smart charging applications."
+S24,Qwen/Qwen2.5-1.5B-Instruct,"1. Continuous electrolyte reduction on fresh Si surfaces during cycling lowers capacity and efficiency.
+2. A method separates main reaction (Si lithiation) from side reaction (electrolyte reduction).
+3. Side reaction rates vary among electrolytes: EC:DEC + FEC < PC < EC:DEC.
+4. Well-cycled Si electrodes show significant coulombic losses in EC:DEC + FEC.
+5. Side reactions impact self-discharge, capacity fade, and battery management."
+S25,Qwen/Qwen2.5-1.5B-Instruct,"1. Anode-free lithium-metal batteries offer higher energy density than graphite-based lithium-ion batteries.
+2. Dendrite growth poses safety risks, but porous current collectors mitigate this.
+3. Temperature during VPD of alpha-brass controls surface Zn concentration.
+4. Lower Zn content (>90%) maintains high Coulombic efficiency (CE) over 100 cycles.
+5. Optimal Zn content is about 1 atomic percent, preventing capacity fading and uniform lithium plating."
+S28,Qwen/Qwen2.5-1.5B-Instruct,"1. This study introduces an end-to-end framework for motion-aware battery health assessment in quadrotors.
+2. A wide range current sensing module captures motion-specific current profiles during real flights.
+3. A high-fidelity battery model is calibrated using reference performance tests and a metaheuristic.
+4. Simulations resolve how different flight motions translate into degradation modes.
+5. The results show that even with the same average energy consumption, different flight profiles can lead to different degradation pathways."
+S29,Qwen/Qwen2.5-1.5B-Instruct,"This study proposes a unified framework for battery ageing analysis using continuous representations of voltage-capacity and capacity-cycle trajectories from heterogeneous public datasets. Across more than 250 cells, statistically significant correlations between knee onset and end-of-life are observed. Early-life models provide increasingly stable RUL predictions as the number of observed cycles increases, with meaningful predictive performance emerging within the first 5-20 cycles and remaining robust under cross-dataset domain shift. The framework integrates continuous modelling, feature extraction, and uncertainty-aware prediction, providing an interpretable and dataset-consistent approach demonstrating robustness across heterogeneous dataset types."
