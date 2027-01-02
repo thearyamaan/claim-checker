@@ -111,7 +111,8 @@ Fact 26 suggests another rule: also flag a claim when a sentence contradicts it.
 
 - One topic, and abstracts only. With 5 claims of each kind in each round, the counts by kind are a hint.
 - There are only 20 real mistakes, from two chatbots and one set of instructions.
-- 141 of the 191 facts have only my label.
+- Ishana's 50 facts all came from Qwen, so 141 of the 191 facts have only my label. That includes all 103 of Gemini's, and 13 of the 20 real mistakes are Gemini's.
+- Fact 25 is arguable. I marked it "wrong number", but its 320 mAh/g matches the abstract. If it counted as supported, the pair would have caught 14 of 19 real mistakes and flagged 64 of 172 good facts.
 - One person, who knows me, gave the second opinion.
 - The numbers check reads digits only, not words such as "three".
 

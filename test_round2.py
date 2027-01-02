@@ -48,6 +48,19 @@ def test_the_readme_matches_the_saved_answers():
     assert f"caught all {both['Caught'].split()[0]} unsupported claims and flagged {both['False alarms'].replace('of', 'of the')} supported ones" in readme
 
 
+def test_what_the_limits_say_about_the_facts():
+    readme = (ROUND2.parent.parent / "README.md").read_text(encoding="utf-8")
+    facts, second = load_facts().set_index("id"), pd.read_csv(ROUND2 / "facts_second.csv")["id"]
+    assert len(second) == 50 and facts.loc[second, "model"].str.startswith("Qwen").all()
+    gemini = facts[facts["model"].str.startswith("gemini")]
+    assert f"{len(facts) - 50} of the {len(facts)} facts have only my label. That includes all {len(gemini)} of Gemini's" in readme
+    assert f"{(gemini['supported'] == 'no').sum()} of the {(facts['supported'] == 'no').sum()} real mistakes are Gemini's" in readme
+    assert facts.kind[25] == "wrong number" and "320 mAh/g" in facts.claim[25] and "320 mAh/g" in facts.abstract[25]
+    answers = pd.read_csv("results_round2.csv").query("set == \"chatbots' facts\"")
+    pair = table(answers.assign(supported=answers["supported"].where(answers["id"] != 25, "yes"))).loc["The pair"]
+    assert f"caught {pair['Caught']} real mistakes and flagged {pair['False alarms']} good facts" in readme
+
+
 ABSTRACTS = pd.read_csv(ROUND2 / "abstracts.csv").set_index("paper")["abstract"]
 
 
