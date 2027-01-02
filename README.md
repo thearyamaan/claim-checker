@@ -127,6 +127,6 @@ python round2.py                     # round two
 
 To run the [website](https://battery-claim-checker.streamlit.app) on your own computer, use `streamlit run app.py`:
 
-![The page, showing the three checks' answers and the closest sentence highlighted](figures/page.png)
+![The page, flagging a claim with a wrong number, with each check's answer underneath](figures/page.png)
 
 The first run downloads the language model (568 MB). [results.csv](results.csv) has round one's 120 answers and [results_round2.csv](results_round2.csv) has round two's 924. [Round one's abstracts](data/abstracts.csv) and [round two's](data/round2/abstracts.csv) link to every paper. The abstracts are arXiv metadata, which is [CC0](https://info.arxiv.org/help/api/tou.html); only broken symbols were cleaned up.
