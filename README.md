@@ -116,6 +116,16 @@ Fact 26 suggests another rule: also flag a claim when a sentence contradicts it.
 - One person, who knows me, gave the second opinion.
 - The numbers check reads digits only, not words such as "three".
 
+## Thanks
+
+**Ishana Sahoo** was the second opinion in both rounds. She labelled all 80 claims and 50 of the chatbots' facts, 130 in total, seeing only the abstracts and the sentences, never my answers. Without her, there would be no way to know whether anyone else reads these claims the way I do. Her labels did three things:
+
+- **They tested mine.** She agreed with me on 36 of 40 claims in round one, 33 of 40 in round two, and 45 of 50 facts.
+- **They showed which claims can be read two ways.** In round two, most of our differences were exaggerations, where it is hard to say how strong is too strong.
+- **They made the main result safer.** On the 33 new claims where we agree, the pair still caught all 14 unsupported ones.
+
+Any mistakes that are left are mine.
+
 ## How to run it
 
 ```bash

@@ -143,7 +143,8 @@ elif pressed:
 show_record()
 
 st.divider()
-st.write("Thanks to Ishana Sahoo, who labelled all 80 claims and 50 of the chatbots' facts without seeing my answers.")
+st.write("Thank you to Ishana Sahoo, who gave the second opinion in both rounds. She labelled all 80 claims and 50 of the chatbots' facts "
+         "without seeing my answers. Without her, there would be no way to know whether anyone else reads these claims the way I do.")
 st.write("[Code and full results](https://github.com/thearyamaan/claim-checker) · "
          "[Battery co-pilot](https://battery-copilot.streamlit.app) · "
          "[Balls in boxes](https://thearyamaan.github.io/box-ball-solitons/) · "
